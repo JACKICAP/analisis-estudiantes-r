@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis Estudiantil | RStudio Dashboard</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div class="bg-decoration"></div>
+
+    <nav>
+        <div class="logo">UNIVERSIDAD <span>ANALYSIS</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#analysis">Visualizaciones</a></li>
+            <li><a href="#full-script">Script R</a></li>
+        </ul>
+        <div class="nav-btns">
+            <a href="script_r.txt" download class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.75rem;">Script .txt</a>
+            <a href="estudiantes_universidad.csv" download class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.75rem; background: var(--text);">Dataset .csv</a>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="hero-badge">Análisis Académico con R & RStudio</div>
+        <h1>Elegancia en la <br><span style="color: var(--primary);">Ciencia de Datos</span></h1>
+        <p>Un estudio detallado sobre el rendimiento universitario, explorando correlaciones y estadísticas mediante un entorno visual refinado e interactivo.</p>
+        <a href="#analysis" class="btn btn-primary">Comenzar Exploración</a>
+    </header>
+
+    <section id="analysis">
+        <div class="section-title reveal">
+            <h2>Resultados del Estudio</h2>
+            <p>Representaciones gráficas recreadas dinámicamente. Haga clic en "Ver Código R" para visualizar la lógica utilizada en RStudio.</p>
+        </div>
+
+        <div class="analysis-grid">
+            <!-- Carrera -->
+            <div class="analysis-card reveal">
+                <h3>Rendimiento por Facultad</h3>
+                <div class="chart-container">
+                    <canvas id="carreraChart"></canvas>
+                </div>
+                <button class="toggle-code" onclick="toggleCode('r1')"><span>📋</span> Ver Código R</button>
+                <div id="r1" class="code-snippet">
+                    <pre><code><span class="r-comment"># Generar gráfico de barras en R</span>
+df %>% 
+  group_by(carrera) %>% 
+  summarise(nota_media = mean(nota_promedio)) %>%
+  ggplot(aes(x=reorder(carrera, nota_media), y=nota_media)) +
+  geom_col(fill=<span class="r-str">"#2d6a4f"</span>) + 
+  coord_flip() + theme_minimal()</code></pre>
+                </div>
+            </div>
+
+            <!-- Scatter -->
+            <div class="analysis-card reveal">
+                <h3>Impacto del Estudio</h3>
+                <div class="chart-container">
+                    <canvas id="scatterChart"></canvas>
+                </div>
+                <button class="toggle-code" onclick="toggleCode('r2')"><span>📋</span> Ver Código R</button>
+                <div id="r2" class="code-snippet">
+                    <pre><code><span class="r-comment"># Dispersión y línea de tendencia</span>
+ggplot(df, aes(x=horas_estudio_dia, y=nota_promedio)) +
+  geom_point(color=<span class="r-str">"#40916c"</span>, alpha=0.5) +
+  geom_smooth(method=<span class="r-str">"lm"</span>, color=<span class="r-str">"#1b4332"</span>) +
+  labs(title=<span class="r-str">"Estudio vs Notas"</span>)</code></pre>
+                </div>
+            </div>
+
+            <!-- Becas -->
+            <div class="analysis-card reveal">
+                <h3>Análisis de Becados</h3>
+                <div class="chart-container">
+                    <canvas id="becadoChart"></canvas>
+                </div>
+                <button class="toggle-code" onclick="toggleCode('r3')"><span>📋</span> Ver Código R</button>
+                <div id="r3" class="code-snippet">
+                    <pre><code><span class="r-comment"># Comparativa mediante Boxplot</span>
+ggplot(df, aes(x=becado, y=nota_promedio, fill=becado)) +
+  geom_boxplot(alpha=0.8) +
+  scale_fill_manual(values=c(<span class="r-str">"No"</span>=<span class="r-str">"#e9ecef"</span>, <span class="r-str">"Sí"</span>=<span class="r-str">"#2d6a4f"</span>)) +
+  theme_classic()</code></pre>
+                </div>
+            </div>
+
+            <!-- Estado -->
+            <div class="analysis-card reveal">
+                <h3>Estado Académico Final</h3>
+                <div class="chart-container">
+                    <canvas id="estadoChart"></canvas>
+                </div>
+                <button class="toggle-code" onclick="toggleCode('r4')"><span>📋</span> Ver Código R</button>
+                <div id="r4" class="code-snippet">
+                    <pre><code><span class="r-comment"># Distribución porcentual</span>
+ggplot(df, aes(x=<span class="r-str">""</span>, fill=estado_academico)) +
+  geom_bar(width=1, stat=<span class="r-str">"count"</span>) +
+  coord_polar(<span class="r-str">"y"</span>, start=0) +
+  theme_void()</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="full-script" class="reveal">
+        <div class="section-title">
+            <h2>Script R Completo</h2>
+            <p>Lógica integral para la carga, limpieza y modelado de datos.</p>
+        </div>
+        <div class="code-wrapper" style="background: #1e1e1e; padding: 2rem; border-radius: 12px; border-left: 5px solid var(--primary); position: relative;">
+            <button class="copy-btn" style="position: absolute; top: 1rem; right: 1rem; background: var(--primary); color: white; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-size: 0.7rem;">COPIAR SCRIPT</button>
+            <pre><code id="full-r-code"># ================================================
+# CASO PRÁCTICO: Rendimiento Universitario
+# ================================================
+library(tidyverse)
+
+# Carga de datos
+df <- read.csv("estudiantes_universidad.csv")
+
+# Resumen estadístico
+summary(df)
+
+# Modelo de regresión lineal
+modelo <- lm(nota_promedio ~ horas_estudio_dia + porcentaje_asistencia, data = df)
+summary(modelo)
+
+# Visualización de resultados
+# (Ver gráficos superiores para snippets específicos)</code></pre>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Dashboard de Rendimiento Estudiantil | Desarrollado para RStudio Case Study</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,1001 @@
+id,codigo_estudiante,carrera,semestre,edad,genero,ciudad_origen,tipo_colegio,horas_estudio_dia,horas_trabajo_semana,nota_promedio,porcentaje_asistencia,deudas_pendientes,becado,internet_en_casa,modalidad_estudio,satisfaccion_1_5,estado_academico
+1,EST-1001,Medicina,Semestre 6,18,Femenino,Trujillo,CEBA,6.8,0,10.6,94.8,1,No,No,Presencial,1,Desaprobado
+2,EST-1002,Medicina,Semestre 7,23,Masculino,Trujillo,Colegio Privado,1.7,8,13.3,70.4,1,No,Sí,Virtual,4,Aprobado
+3,EST-1003,Sistemas,Semestre 2,24,Masculino,Lima,CEBA,3.1,0,12.7,66.2,1,No,Sí,Presencial,5,Aprobado
+4,EST-1004,Psicología,Semestre 9,23,Masculino,Lima,CEBA,1.7,8,11.6,91.6,0,No,Sí,Semipresencial,5,Aprobado
+5,EST-1005,Administración,Semestre 8,29,Femenino,Trujillo,Colegio Nacional,2.3,4,16.0,86.7,0,No,No,Presencial,5,Aprobado
+6,EST-1006,Ingeniería Industrial,Semestre 3,28,Femenino,Lima,Colegio Nacional,7.9,0,14.2,94.2,0,No,Sí,Presencial,1,Aprobado
+7,EST-1007,Psicología,Semestre 8,28,Masculino,Arequipa,Colegio Nacional,3.8,8,13.2,91.6,2,No,No,Presencial,3,Aprobado
+8,EST-1008,Ingeniería Industrial,Semestre 4,30,Femenino,Chiclayo,CEBA,1.1,0,11.4,93.7,0,No,Sí,Presencial,2,Aprobado
+9,EST-1009,Contabilidad,Semestre 2,29,Femenino,Piura,Colegio Nacional,4.2,4,12.4,95.6,1,No,No,Presencial,1,Aprobado
+10,EST-1010,Derecho,Semestre 5,30,Femenino,Lima,Colegio Privado,6.8,0,14.1,70.0,0,No,No,Virtual,4,Aprobado
+11,EST-1011,Derecho,Semestre 8,26,Femenino,Cusco,Colegio Nacional,6.1,4,13.6,55.9,2,No,Sí,Virtual,3,Aprobado
+12,EST-1012,Medicina,Semestre 10,22,Femenino,Arequipa,CEBA,4.1,4,14.4,55.9,0,No,No,Presencial,3,Aprobado
+13,EST-1013,Medicina,Semestre 10,22,Masculino,Trujillo,CEBA,7.5,4,14.9,87.0,1,No,No,Semipresencial,2,Aprobado
+14,EST-1014,Medicina,Semestre 2,24,Femenino,Arequipa,Colegio Nacional,1.9,0,15.0,62.0,1,Sí,No,Semipresencial,4,Aprobado
+15,EST-1015,Ingeniería Industrial,Semestre 1,22,Femenino,Lima,CEBA,7.2,0,12.8,93.7,2,Sí,Sí,Presencial,3,Aprobado
+16,EST-1016,Derecho,Semestre 2,20,Masculino,Chiclayo,Colegio Nacional,4.4,0,12.1,90.3,0,No,Sí,Virtual,5,Aprobado
+17,EST-1017,Sistemas,Semestre 8,29,Masculino,Arequipa,Colegio Privado,1.8,0,14.2,93.6,0,Sí,Sí,Presencial,2,Aprobado
+18,EST-1018,Medicina,Semestre 5,24,Masculino,Lima,Colegio Nacional,6.3,4,10.1,88.0,0,No,Sí,Virtual,3,Desaprobado
+19,EST-1019,Sistemas,Semestre 7,29,Masculino,Piura,Colegio Privado,1.0,4,11.9,58.8,0,No,Sí,Presencial,2,Aprobado
+20,EST-1020,Sistemas,Semestre 3,23,Masculino,Lima,CEBA,3.9,4,16.0,95.4,2,No,Sí,Semipresencial,4,Aprobado
+21,EST-1021,Ingeniería Industrial,Semestre 2,22,Femenino,Chiclayo,CEBA,3.2,0,11.2,56.7,0,Sí,Sí,Semipresencial,4,Aprobado
+22,EST-1022,Medicina,Semestre 5,28,Masculino,Piura,CEBA,3.2,0,14.5,55.4,0,No,No,Semipresencial,4,Aprobado
+23,EST-1023,Medicina,Semestre 8,22,Femenino,Arequipa,Colegio Nacional,7.2,4,14.3,58.8,2,No,No,Semipresencial,2,Aprobado
+24,EST-1024,Contabilidad,Semestre 9,25,Femenino,Piura,Colegio Nacional,3.4,0,8.4,56.1,2,No,Sí,Semipresencial,3,Desaprobado
+25,EST-1025,Sistemas,Semestre 1,22,Masculino,Cusco,Colegio Privado,2.8,8,13.0,84.3,0,No,Sí,Presencial,5,Aprobado
+26,EST-1026,Derecho,Semestre 10,28,Masculino,Chiclayo,Colegio Privado,7.3,8,14.1,93.0,0,No,Sí,Semipresencial,3,Aprobado
+27,EST-1027,Ingeniería Industrial,Semestre 4,22,Masculino,Cusco,Colegio Nacional,4.6,0,14.5,59.4,1,No,Sí,Virtual,1,Aprobado
+28,EST-1028,Psicología,Semestre 4,18,Femenino,Chiclayo,Colegio Privado,3.6,0,11.4,78.7,2,No,Sí,Virtual,5,Aprobado
+29,EST-1029,Medicina,Semestre 8,23,Femenino,Lima,CEBA,6.8,0,10.6,75.6,2,Sí,Sí,Presencial,4,Desaprobado
+30,EST-1030,Contabilidad,Semestre 9,18,Masculino,Lima,Colegio Privado,5.2,0,13.4,73.4,0,No,Sí,Virtual,1,Aprobado
+31,EST-1031,Contabilidad,Semestre 6,21,Femenino,Lima,Colegio Nacional,4.4,0,15.6,57.2,0,No,Sí,Semipresencial,2,Aprobado
+32,EST-1032,Ingeniería Industrial,Semestre 6,30,Femenino,Chiclayo,CEBA,1.3,4,16.1,80.8,2,No,Sí,Presencial,4,Aprobado
+33,EST-1033,Derecho,Semestre 3,27,Femenino,Trujillo,CEBA,4.2,4,12.8,87.8,0,No,No,Presencial,2,Aprobado
+34,EST-1034,Medicina,Semestre 8,21,Masculino,Arequipa,CEBA,5.5,0,12.3,86.8,2,No,Sí,Semipresencial,5,Aprobado
+35,EST-1035,Sistemas,Semestre 10,17,Femenino,Arequipa,Colegio Nacional,7.7,0,9.4,77.6,0,Sí,Sí,Semipresencial,1,Desaprobado
+36,EST-1036,Psicología,Semestre 10,18,Femenino,Cusco,Colegio Nacional,6.6,0,12.9,82.3,1,Sí,No,Virtual,1,Aprobado
+37,EST-1037,Sistemas,Semestre 1,25,Masculino,Arequipa,Colegio Privado,3.2,0,19.4,79.4,0,No,Sí,Virtual,3,Aprobado
+38,EST-1038,Ingeniería Industrial,Semestre 3,26,Femenino,Arequipa,Colegio Privado,7.7,0,17.3,56.2,0,No,No,Virtual,1,Aprobado
+39,EST-1039,Psicología,Semestre 5,30,Masculino,Trujillo,Colegio Privado,7.3,0,14.7,81.4,1,No,Sí,Semipresencial,3,Aprobado
+40,EST-1040,Ingeniería Industrial,Semestre 7,24,Masculino,Trujillo,CEBA,1.2,0,17.5,96.1,0,No,Sí,Virtual,2,Aprobado
+41,EST-1041,Ingeniería Industrial,Semestre 8,30,Femenino,Lima,Colegio Nacional,5.5,0,13.8,79.3,0,No,No,Virtual,5,Aprobado
+42,EST-1042,Contabilidad,Semestre 10,27,Femenino,Chiclayo,Colegio Nacional,7.8,0,12.1,57.7,1,No,Sí,Semipresencial,4,Aprobado
+43,EST-1043,Contabilidad,Semestre 9,17,Masculino,Piura,CEBA,2.1,0,12.6,59.0,0,No,Sí,Virtual,4,Aprobado
+44,EST-1044,Medicina,Semestre 6,21,Femenino,Lima,CEBA,7.9,4,13.3,67.3,0,No,Sí,Presencial,4,Aprobado
+45,EST-1045,Derecho,Semestre 1,24,Masculino,Chiclayo,Colegio Privado,1.0,0,12.3,95.3,1,No,Sí,Semipresencial,1,Aprobado
+46,EST-1046,Contabilidad,Semestre 2,30,Femenino,Arequipa,Colegio Privado,3.6,8,11.2,71.1,0,Sí,Sí,Presencial,4,Aprobado
+47,EST-1047,Medicina,Semestre 4,17,Femenino,Trujillo,Colegio Nacional,6.3,0,11.8,63.6,2,No,Sí,Virtual,2,Aprobado
+48,EST-1048,Medicina,Semestre 8,28,Femenino,Arequipa,CEBA,5.2,0,9.9,63.8,1,Sí,Sí,Presencial,5,Desaprobado
+49,EST-1049,Medicina,Semestre 10,27,Masculino,Chiclayo,CEBA,5.2,0,14.7,57.9,0,No,Sí,Semipresencial,2,Aprobado
+50,EST-1050,Contabilidad,Semestre 10,27,Femenino,Trujillo,Colegio Nacional,4.9,4,14.0,55.1,1,Sí,Sí,Semipresencial,4,Aprobado
+51,EST-1051,Psicología,Semestre 9,24,Femenino,Arequipa,Colegio Privado,3.5,0,14.8,67.5,1,No,Sí,Presencial,1,Aprobado
+52,EST-1052,Sistemas,Semestre 10,17,Masculino,Trujillo,Colegio Privado,7.9,0,12.3,65.2,1,Sí,Sí,Presencial,2,Aprobado
+53,EST-1053,Ingeniería Industrial,Semestre 2,24,Masculino,Trujillo,Colegio Nacional,4.0,0,10.6,70.0,0,No,Sí,Virtual,4,Desaprobado
+54,EST-1054,Sistemas,Semestre 9,20,Masculino,Lima,Colegio Privado,7.6,8,11.6,82.9,0,No,Sí,Virtual,1,Aprobado
+55,EST-1055,Sistemas,Semestre 2,19,Masculino,Trujillo,Colegio Privado,1.4,0,13.8,82.5,1,Sí,Sí,Virtual,1,Aprobado
+56,EST-1056,Derecho,Semestre 2,29,Femenino,Cusco,CEBA,3.9,8,12.7,90.4,2,Sí,No,Semipresencial,4,Aprobado
+57,EST-1057,Contabilidad,Semestre 2,27,Masculino,Piura,Colegio Nacional,7.6,0,11.4,63.7,0,Sí,Sí,Semipresencial,5,Aprobado
+58,EST-1058,Contabilidad,Semestre 9,22,Masculino,Trujillo,CEBA,3.9,8,14.1,75.0,0,No,Sí,Virtual,1,Aprobado
+59,EST-1059,Medicina,Semestre 9,29,Masculino,Piura,CEBA,3.5,8,16.7,61.6,0,No,Sí,Semipresencial,3,Aprobado
+60,EST-1060,Ingeniería Industrial,Semestre 3,20,Masculino,Lima,Colegio Privado,4.5,8,10.6,93.6,1,No,Sí,Presencial,2,Desaprobado
+61,EST-1061,Medicina,Semestre 8,28,Masculino,Lima,Colegio Privado,7.9,8,11.8,80.5,0,No,No,Presencial,3,Aprobado
+62,EST-1062,Administración,Semestre 8,17,Femenino,Chiclayo,Colegio Privado,5.5,0,8.9,86.2,1,No,Sí,Presencial,4,Desaprobado
+63,EST-1063,Administración,Semestre 7,30,Femenino,Lima,Colegio Nacional,7.9,0,15.8,80.0,0,No,No,Presencial,2,Aprobado
+64,EST-1064,Contabilidad,Semestre 4,19,Masculino,Lima,Colegio Nacional,2.5,0,13.6,66.8,0,No,Sí,Virtual,2,Aprobado
+65,EST-1065,Ingeniería Industrial,Semestre 2,30,Femenino,Trujillo,CEBA,5.7,4,10.6,70.2,0,No,No,Presencial,2,Desaprobado
+66,EST-1066,Sistemas,Semestre 9,26,Femenino,Chiclayo,Colegio Privado,7.2,0,9.2,60.3,0,No,Sí,Virtual,5,Desaprobado
+67,EST-1067,Psicología,Semestre 10,27,Masculino,Chiclayo,Colegio Privado,2.7,0,13.8,93.4,0,No,Sí,Presencial,2,Aprobado
+68,EST-1068,Derecho,Semestre 9,24,Femenino,Chiclayo,CEBA,2.5,0,10.2,90.3,2,Sí,Sí,Virtual,5,Desaprobado
+69,EST-1069,Derecho,Semestre 8,24,Masculino,Arequipa,Colegio Nacional,2.3,0,10.7,98.0,1,No,No,Presencial,5,Desaprobado
+70,EST-1070,Sistemas,Semestre 8,20,Masculino,Arequipa,Colegio Nacional,3.8,0,13.0,74.1,1,No,Sí,Virtual,3,Aprobado
+71,EST-1071,Derecho,Semestre 8,22,Femenino,Trujillo,Colegio Privado,2.6,0,10.1,74.2,1,No,No,Virtual,3,Desaprobado
+72,EST-1072,Administración,Semestre 1,24,Masculino,Lima,Colegio Nacional,2.6,0,14.3,71.2,0,No,Sí,Presencial,3,Aprobado
+73,EST-1073,Ingeniería Industrial,Semestre 6,25,Femenino,Lima,Colegio Privado,2.4,0,12.6,88.5,0,No,Sí,Virtual,5,Aprobado
+74,EST-1074,Sistemas,Semestre 6,23,Masculino,Arequipa,CEBA,7.6,8,11.8,89.1,0,No,Sí,Semipresencial,4,Aprobado
+75,EST-1075,Psicología,Semestre 4,20,Femenino,Arequipa,Colegio Privado,4.6,8,13.7,75.8,0,No,Sí,Virtual,4,Aprobado
+76,EST-1076,Ingeniería Industrial,Semestre 9,22,Masculino,Cusco,Colegio Privado,2.0,0,9.5,68.8,0,No,Sí,Semipresencial,3,Desaprobado
+77,EST-1077,Sistemas,Semestre 7,29,Femenino,Cusco,Colegio Nacional,5.8,0,13.3,90.3,0,No,Sí,Virtual,5,Aprobado
+78,EST-1078,Derecho,Semestre 2,23,Masculino,Chiclayo,CEBA,2.3,0,14.0,69.8,1,No,Sí,Presencial,2,Aprobado
+79,EST-1079,Sistemas,Semestre 1,28,Masculino,Cusco,Colegio Nacional,5.2,0,13.9,98.3,0,No,Sí,Virtual,3,Aprobado
+80,EST-1080,Ingeniería Industrial,Semestre 9,19,Femenino,Cusco,CEBA,3.3,0,14.4,95.9,1,No,Sí,Presencial,2,Aprobado
+81,EST-1081,Sistemas,Semestre 7,20,Femenino,Trujillo,Colegio Nacional,1.9,0,11.8,84.9,0,No,Sí,Presencial,5,Aprobado
+82,EST-1082,Psicología,Semestre 3,18,Femenino,Piura,Colegio Nacional,6.8,0,17.8,82.2,0,No,No,Semipresencial,4,Aprobado
+83,EST-1083,Contabilidad,Semestre 2,27,Masculino,Piura,CEBA,7.2,4,10.8,90.7,1,No,No,Virtual,2,Desaprobado
+84,EST-1084,Psicología,Semestre 8,27,Femenino,Chiclayo,Colegio Nacional,2.3,8,17.4,59.3,0,No,Sí,Semipresencial,3,Aprobado
+85,EST-1085,Psicología,Semestre 4,23,Masculino,Trujillo,Colegio Nacional,7.9,8,15.2,89.0,2,No,No,Semipresencial,4,Aprobado
+86,EST-1086,Psicología,Semestre 1,17,Masculino,Cusco,Colegio Nacional,1.5,0,15.2,86.3,1,No,Sí,Presencial,4,Aprobado
+87,EST-1087,Ingeniería Industrial,Semestre 5,28,Femenino,Trujillo,Colegio Nacional,7.4,0,12.2,75.8,0,No,No,Presencial,2,Aprobado
+88,EST-1088,Derecho,Semestre 1,18,Femenino,Arequipa,Colegio Privado,2.2,0,11.0,60.6,1,No,Sí,Virtual,1,Aprobado
+89,EST-1089,Administración,Semestre 3,28,Femenino,Lima,CEBA,1.2,8,14.3,92.6,2,Sí,No,Presencial,3,Aprobado
+90,EST-1090,Sistemas,Semestre 1,23,Femenino,Lima,Colegio Nacional,6.4,0,17.3,71.9,0,No,Sí,Virtual,1,Aprobado
+91,EST-1091,Medicina,Semestre 4,27,Masculino,Trujillo,Colegio Privado,1.4,0,14.9,62.6,0,Sí,No,Semipresencial,5,Aprobado
+92,EST-1092,Derecho,Semestre 4,20,Femenino,Trujillo,Colegio Nacional,7.5,4,9.0,97.3,0,No,Sí,Presencial,1,Desaprobado
+93,EST-1093,Medicina,Semestre 7,22,Masculino,Cusco,Colegio Privado,1.1,0,12.6,91.7,2,No,Sí,Semipresencial,1,Aprobado
+94,EST-1094,Ingeniería Industrial,Semestre 8,28,Femenino,Arequipa,CEBA,4.8,8,13.7,62.7,0,No,No,Semipresencial,2,Aprobado
+95,EST-1095,Sistemas,Semestre 6,27,Masculino,Piura,Colegio Nacional,4.4,0,19.0,75.2,2,No,Sí,Virtual,2,Aprobado
+96,EST-1096,Medicina,Semestre 4,23,Masculino,Arequipa,Colegio Privado,6.3,8,14.1,58.6,0,No,No,Presencial,3,Aprobado
+97,EST-1097,Administración,Semestre 1,28,Masculino,Chiclayo,Colegio Privado,5.2,4,13.3,67.5,0,No,Sí,Virtual,1,Aprobado
+98,EST-1098,Administración,Semestre 4,25,Femenino,Chiclayo,Colegio Nacional,1.4,0,11.3,91.1,0,No,Sí,Presencial,2,Aprobado
+99,EST-1099,Ingeniería Industrial,Semestre 8,20,Masculino,Cusco,CEBA,1.4,0,14.7,62.8,2,No,Sí,Virtual,5,Aprobado
+100,EST-1100,Administración,Semestre 5,28,Femenino,Chiclayo,Colegio Nacional,2.4,4,13.0,62.9,0,No,Sí,Virtual,5,Aprobado
+101,EST-1101,Ingeniería Industrial,Semestre 8,22,Femenino,Cusco,Colegio Nacional,3.8,0,10.9,82.4,1,No,No,Virtual,1,Desaprobado
+102,EST-1102,Derecho,Semestre 10,19,Femenino,Cusco,CEBA,4.9,0,14.0,62.9,1,No,Sí,Semipresencial,4,Aprobado
+103,EST-1103,Ingeniería Industrial,Semestre 8,22,Femenino,Cusco,CEBA,2.0,4,15.4,55.2,2,No,No,Virtual,4,Aprobado
+104,EST-1104,Psicología,Semestre 7,21,Masculino,Arequipa,Colegio Privado,5.5,8,18.7,58.2,0,Sí,No,Virtual,5,Aprobado
+105,EST-1105,Derecho,Semestre 6,28,Femenino,Chiclayo,CEBA,4.4,0,12.3,96.7,0,No,No,Semipresencial,1,Aprobado
+106,EST-1106,Medicina,Semestre 1,27,Masculino,Lima,Colegio Nacional,5.5,0,10.1,82.2,0,No,Sí,Presencial,5,Desaprobado
+107,EST-1107,Psicología,Semestre 7,28,Femenino,Piura,Colegio Privado,5.1,0,11.9,74.0,1,No,Sí,Semipresencial,5,Aprobado
+108,EST-1108,Sistemas,Semestre 7,28,Femenino,Chiclayo,Colegio Privado,7.1,0,13.3,83.6,0,No,Sí,Presencial,2,Aprobado
+109,EST-1109,Sistemas,Semestre 3,24,Femenino,Arequipa,CEBA,1.0,0,13.9,73.8,0,No,Sí,Presencial,2,Aprobado
+110,EST-1110,Psicología,Semestre 4,19,Masculino,Chiclayo,Colegio Nacional,4.5,0,10.9,60.0,2,No,Sí,Presencial,2,Desaprobado
+111,EST-1111,Sistemas,Semestre 5,23,Masculino,Trujillo,Colegio Nacional,4.1,8,16.3,58.6,0,No,Sí,Semipresencial,3,Aprobado
+112,EST-1112,Psicología,Semestre 4,24,Masculino,Piura,Colegio Nacional,5.7,0,15.8,55.4,0,Sí,Sí,Virtual,1,Aprobado
+113,EST-1113,Derecho,Semestre 10,29,Femenino,Chiclayo,Colegio Privado,2.9,4,11.3,74.3,0,No,Sí,Virtual,2,Aprobado
+114,EST-1114,Ingeniería Industrial,Semestre 10,22,Masculino,Piura,Colegio Privado,7.1,0,13.9,55.1,1,No,Sí,Semipresencial,5,Aprobado
+115,EST-1115,Contabilidad,Semestre 4,24,Femenino,Chiclayo,Colegio Privado,5.3,4,9.8,55.1,0,Sí,Sí,Presencial,1,Desaprobado
+116,EST-1116,Psicología,Semestre 10,23,Masculino,Chiclayo,Colegio Nacional,6.2,0,13.2,70.7,1,Sí,No,Semipresencial,3,Aprobado
+117,EST-1117,Sistemas,Semestre 10,30,Masculino,Cusco,CEBA,6.0,0,16.6,68.6,2,No,Sí,Semipresencial,4,Aprobado
+118,EST-1118,Administración,Semestre 4,20,Femenino,Arequipa,CEBA,2.2,0,16.7,59.7,0,No,Sí,Virtual,4,Aprobado
+119,EST-1119,Medicina,Semestre 8,18,Femenino,Chiclayo,CEBA,5.7,0,16.6,77.1,0,No,Sí,Semipresencial,3,Aprobado
+120,EST-1120,Medicina,Semestre 7,27,Masculino,Lima,Colegio Nacional,6.5,4,11.8,91.4,0,No,Sí,Virtual,3,Aprobado
+121,EST-1121,Administración,Semestre 10,28,Masculino,Cusco,Colegio Privado,7.6,8,10.2,97.9,2,Sí,Sí,Virtual,1,Desaprobado
+122,EST-1122,Sistemas,Semestre 6,27,Masculino,Piura,Colegio Privado,7.5,0,17.1,78.4,2,No,Sí,Virtual,4,Aprobado
+123,EST-1123,Sistemas,Semestre 3,21,Masculino,Trujillo,CEBA,6.9,4,12.9,67.8,0,No,Sí,Semipresencial,5,Aprobado
+124,EST-1124,Medicina,Semestre 8,30,Masculino,Chiclayo,Colegio Nacional,2.5,0,12.2,86.7,1,Sí,Sí,Semipresencial,2,Aprobado
+125,EST-1125,Sistemas,Semestre 1,29,Femenino,Chiclayo,Colegio Privado,2.3,4,13.2,91.7,0,Sí,No,Virtual,3,Aprobado
+126,EST-1126,Psicología,Semestre 7,18,Femenino,Piura,Colegio Nacional,4.7,0,11.4,67.7,0,No,Sí,Semipresencial,2,Aprobado
+127,EST-1127,Psicología,Semestre 5,27,Femenino,Chiclayo,CEBA,2.1,0,10.8,95.4,0,No,Sí,Presencial,1,Desaprobado
+128,EST-1128,Psicología,Semestre 3,23,Masculino,Lima,CEBA,5.8,0,14.5,96.7,0,No,No,Semipresencial,2,Aprobado
+129,EST-1129,Derecho,Semestre 6,23,Femenino,Chiclayo,Colegio Privado,7.8,4,13.5,72.8,0,No,No,Virtual,1,Aprobado
+130,EST-1130,Contabilidad,Semestre 8,17,Femenino,Trujillo,CEBA,1.8,0,14.8,58.7,1,No,Sí,Semipresencial,5,Aprobado
+131,EST-1131,Sistemas,Semestre 2,26,Masculino,Cusco,CEBA,2.3,4,17.4,68.4,0,Sí,Sí,Presencial,1,Aprobado
+132,EST-1132,Derecho,Semestre 7,30,Masculino,Piura,CEBA,4.8,8,13.5,77.0,2,Sí,Sí,Presencial,1,Aprobado
+133,EST-1133,Derecho,Semestre 1,24,Masculino,Piura,Colegio Privado,6.6,0,16.7,84.4,0,No,Sí,Virtual,1,Aprobado
+134,EST-1134,Administración,Semestre 9,23,Femenino,Chiclayo,Colegio Privado,7.8,0,14.3,66.2,0,No,No,Semipresencial,2,Aprobado
+135,EST-1135,Derecho,Semestre 6,25,Masculino,Piura,Colegio Privado,4.6,0,13.1,56.7,0,No,Sí,Virtual,2,Aprobado
+136,EST-1136,Medicina,Semestre 3,26,Masculino,Trujillo,CEBA,4.0,8,12.9,66.5,1,No,No,Virtual,4,Aprobado
+137,EST-1137,Derecho,Semestre 3,20,Femenino,Cusco,Colegio Privado,1.5,0,17.4,63.7,0,No,No,Presencial,2,Aprobado
+138,EST-1138,Administración,Semestre 10,18,Masculino,Trujillo,Colegio Privado,2.9,0,13.4,78.9,2,No,Sí,Virtual,3,Aprobado
+139,EST-1139,Sistemas,Semestre 3,29,Femenino,Piura,Colegio Privado,2.6,0,19.2,65.0,0,Sí,Sí,Presencial,5,Aprobado
+140,EST-1140,Contabilidad,Semestre 9,28,Femenino,Cusco,Colegio Nacional,5.0,0,17.5,79.8,2,Sí,Sí,Virtual,2,Aprobado
+141,EST-1141,Derecho,Semestre 9,26,Femenino,Piura,CEBA,7.2,4,12.2,55.4,2,No,Sí,Virtual,2,Aprobado
+142,EST-1142,Medicina,Semestre 1,27,Femenino,Cusco,CEBA,7.8,0,13.7,85.5,1,No,Sí,Virtual,4,Aprobado
+143,EST-1143,Psicología,Semestre 5,25,Masculino,Chiclayo,Colegio Nacional,7.6,0,11.8,97.6,1,No,Sí,Presencial,1,Aprobado
+144,EST-1144,Derecho,Semestre 3,17,Masculino,Cusco,Colegio Privado,1.6,0,18.1,67.9,1,Sí,No,Semipresencial,5,Aprobado
+145,EST-1145,Medicina,Semestre 9,18,Masculino,Piura,Colegio Privado,3.8,0,9.4,88.6,1,No,Sí,Presencial,5,Desaprobado
+146,EST-1146,Administración,Semestre 9,19,Femenino,Cusco,Colegio Nacional,1.5,0,9.8,92.8,2,No,Sí,Virtual,4,Desaprobado
+147,EST-1147,Contabilidad,Semestre 2,27,Masculino,Chiclayo,CEBA,2.7,8,16.4,68.1,1,No,Sí,Semipresencial,2,Aprobado
+148,EST-1148,Administración,Semestre 7,21,Femenino,Lima,CEBA,7.5,8,9.5,92.2,0,No,No,Virtual,1,Desaprobado
+149,EST-1149,Contabilidad,Semestre 6,22,Masculino,Piura,CEBA,1.8,0,14.7,71.0,0,No,No,Presencial,2,Aprobado
+150,EST-1150,Ingeniería Industrial,Semestre 7,24,Femenino,Arequipa,CEBA,1.0,0,12.5,65.2,1,No,Sí,Virtual,3,Aprobado
+151,EST-1151,Psicología,Semestre 2,27,Masculino,Arequipa,Colegio Privado,6.9,0,16.1,55.3,0,Sí,Sí,Virtual,3,Aprobado
+152,EST-1152,Ingeniería Industrial,Semestre 6,19,Femenino,Chiclayo,CEBA,5.7,0,16.7,97.7,0,Sí,No,Presencial,4,Aprobado
+153,EST-1153,Sistemas,Semestre 6,29,Masculino,Arequipa,Colegio Nacional,6.5,4,7.8,92.9,1,No,Sí,Virtual,1,Desaprobado
+154,EST-1154,Ingeniería Industrial,Semestre 9,29,Femenino,Trujillo,Colegio Privado,5.8,0,13.4,85.5,0,No,Sí,Virtual,4,Aprobado
+155,EST-1155,Sistemas,Semestre 2,23,Masculino,Cusco,CEBA,2.7,0,13.3,67.7,0,No,Sí,Presencial,4,Aprobado
+156,EST-1156,Derecho,Semestre 9,19,Femenino,Lima,Colegio Privado,2.3,0,11.9,93.5,0,No,Sí,Presencial,2,Aprobado
+157,EST-1157,Psicología,Semestre 3,17,Femenino,Cusco,Colegio Nacional,5.3,0,14.2,73.3,0,No,Sí,Semipresencial,3,Aprobado
+158,EST-1158,Medicina,Semestre 7,17,Femenino,Lima,Colegio Nacional,3.1,0,13.9,67.1,0,No,No,Presencial,2,Aprobado
+159,EST-1159,Ingeniería Industrial,Semestre 1,27,Femenino,Trujillo,Colegio Privado,6.2,0,13.1,82.3,1,No,Sí,Presencial,4,Aprobado
+160,EST-1160,Medicina,Semestre 2,17,Femenino,Arequipa,CEBA,5.8,0,15.5,89.7,0,No,Sí,Virtual,3,Aprobado
+161,EST-1161,Derecho,Semestre 4,23,Masculino,Lima,CEBA,1.6,0,16.3,60.4,2,No,Sí,Semipresencial,4,Aprobado
+162,EST-1162,Contabilidad,Semestre 6,28,Femenino,Piura,CEBA,4.3,0,16.5,79.0,0,Sí,Sí,Virtual,2,Aprobado
+163,EST-1163,Contabilidad,Semestre 9,22,Femenino,Chiclayo,Colegio Nacional,4.1,0,14.3,73.9,2,Sí,Sí,Virtual,5,Aprobado
+164,EST-1164,Derecho,Semestre 1,17,Femenino,Piura,Colegio Privado,6.6,0,13.0,86.2,1,No,Sí,Semipresencial,2,Aprobado
+165,EST-1165,Psicología,Semestre 7,26,Masculino,Trujillo,CEBA,2.9,0,16.8,81.6,0,No,Sí,Virtual,3,Aprobado
+166,EST-1166,Ingeniería Industrial,Semestre 9,19,Masculino,Trujillo,Colegio Nacional,2.6,0,13.6,79.0,0,Sí,Sí,Semipresencial,3,Aprobado
+167,EST-1167,Sistemas,Semestre 4,20,Femenino,Piura,Colegio Privado,4.7,0,11.4,98.7,0,Sí,Sí,Virtual,2,Aprobado
+168,EST-1168,Medicina,Semestre 1,30,Masculino,Chiclayo,CEBA,1.1,0,10.7,64.9,0,No,Sí,Semipresencial,1,Desaprobado
+169,EST-1169,Medicina,Semestre 7,21,Femenino,Arequipa,CEBA,7.1,8,9.1,64.9,0,No,No,Semipresencial,2,Desaprobado
+170,EST-1170,Contabilidad,Semestre 7,19,Masculino,Piura,Colegio Privado,7.3,0,12.1,59.2,0,No,Sí,Semipresencial,2,Aprobado
+171,EST-1171,Medicina,Semestre 3,21,Femenino,Arequipa,Colegio Privado,1.1,0,17.0,85.9,0,Sí,Sí,Semipresencial,1,Aprobado
+172,EST-1172,Ingeniería Industrial,Semestre 7,28,Masculino,Chiclayo,Colegio Nacional,4.7,0,10.5,82.1,1,No,Sí,Presencial,1,Desaprobado
+173,EST-1173,Sistemas,Semestre 4,18,Masculino,Arequipa,Colegio Privado,2.9,0,16.6,90.7,0,Sí,Sí,Semipresencial,1,Aprobado
+174,EST-1174,Sistemas,Semestre 8,19,Masculino,Lima,Colegio Nacional,3.2,0,12.2,76.6,0,Sí,Sí,Presencial,5,Aprobado
+175,EST-1175,Contabilidad,Semestre 9,18,Masculino,Trujillo,CEBA,4.6,0,14.2,96.0,0,No,No,Virtual,4,Aprobado
+176,EST-1176,Medicina,Semestre 4,23,Femenino,Lima,CEBA,5.8,0,12.3,77.1,0,No,Sí,Virtual,3,Aprobado
+177,EST-1177,Contabilidad,Semestre 2,18,Femenino,Piura,Colegio Privado,7.3,0,12.3,78.9,2,No,No,Virtual,2,Aprobado
+178,EST-1178,Contabilidad,Semestre 2,24,Femenino,Arequipa,Colegio Privado,5.6,0,12.5,91.5,0,Sí,Sí,Virtual,2,Aprobado
+179,EST-1179,Sistemas,Semestre 8,18,Femenino,Trujillo,Colegio Privado,1.8,0,9.9,61.5,0,No,Sí,Virtual,4,Desaprobado
+180,EST-1180,Medicina,Semestre 8,23,Femenino,Piura,CEBA,5.2,0,15.3,61.2,0,No,No,Virtual,5,Aprobado
+181,EST-1181,Derecho,Semestre 9,30,Masculino,Arequipa,Colegio Nacional,2.6,0,11.2,81.0,0,Sí,Sí,Virtual,3,Aprobado
+182,EST-1182,Psicología,Semestre 9,19,Femenino,Arequipa,CEBA,7.4,0,12.2,57.7,0,No,Sí,Virtual,3,Aprobado
+183,EST-1183,Administración,Semestre 4,30,Masculino,Chiclayo,CEBA,2.6,0,16.4,61.4,0,No,Sí,Presencial,1,Aprobado
+184,EST-1184,Sistemas,Semestre 8,26,Masculino,Piura,Colegio Privado,7.1,0,16.1,61.6,0,Sí,Sí,Presencial,1,Aprobado
+185,EST-1185,Psicología,Semestre 3,28,Masculino,Arequipa,Colegio Nacional,2.0,8,12.8,73.5,0,No,Sí,Semipresencial,3,Aprobado
+186,EST-1186,Derecho,Semestre 1,29,Femenino,Chiclayo,Colegio Nacional,2.2,0,11.5,55.5,1,No,Sí,Virtual,5,Aprobado
+187,EST-1187,Contabilidad,Semestre 3,18,Masculino,Chiclayo,CEBA,4.7,0,14.8,64.5,2,Sí,Sí,Semipresencial,4,Aprobado
+188,EST-1188,Sistemas,Semestre 2,28,Femenino,Chiclayo,Colegio Privado,4.3,0,13.3,84.4,1,No,Sí,Presencial,1,Aprobado
+189,EST-1189,Ingeniería Industrial,Semestre 5,18,Masculino,Piura,Colegio Nacional,1.5,0,9.6,56.3,0,No,Sí,Virtual,1,Desaprobado
+190,EST-1190,Derecho,Semestre 4,20,Masculino,Trujillo,Colegio Nacional,5.5,0,10.6,65.8,0,Sí,No,Virtual,1,Desaprobado
+191,EST-1191,Contabilidad,Semestre 1,29,Femenino,Chiclayo,CEBA,3.0,4,11.3,72.6,0,No,Sí,Presencial,3,Aprobado
+192,EST-1192,Sistemas,Semestre 9,29,Masculino,Chiclayo,Colegio Privado,2.1,8,13.5,90.8,1,Sí,Sí,Presencial,2,Aprobado
+193,EST-1193,Medicina,Semestre 2,20,Femenino,Trujillo,Colegio Privado,7.2,0,13.7,98.4,2,No,No,Semipresencial,2,Aprobado
+194,EST-1194,Ingeniería Industrial,Semestre 7,28,Femenino,Lima,Colegio Nacional,6.4,4,12.0,65.8,2,Sí,Sí,Presencial,5,Aprobado
+195,EST-1195,Derecho,Semestre 5,30,Femenino,Trujillo,Colegio Nacional,7.8,0,10.7,62.6,0,No,Sí,Presencial,3,Desaprobado
+196,EST-1196,Medicina,Semestre 3,29,Femenino,Lima,Colegio Privado,4.2,4,13.5,99.0,1,No,Sí,Virtual,5,Aprobado
+197,EST-1197,Psicología,Semestre 7,30,Femenino,Trujillo,CEBA,5.3,0,10.7,83.1,0,No,Sí,Presencial,4,Desaprobado
+198,EST-1198,Medicina,Semestre 10,17,Femenino,Cusco,Colegio Nacional,6.2,0,14.6,66.0,2,Sí,Sí,Semipresencial,1,Aprobado
+199,EST-1199,Sistemas,Semestre 7,18,Masculino,Chiclayo,Colegio Nacional,2.6,0,16.1,70.7,1,No,Sí,Virtual,1,Aprobado
+200,EST-1200,Administración,Semestre 7,23,Masculino,Trujillo,Colegio Privado,3.3,0,10.9,70.4,2,No,Sí,Presencial,4,Desaprobado
+201,EST-1201,Administración,Semestre 9,24,Femenino,Arequipa,Colegio Nacional,2.0,0,13.2,82.0,1,Sí,Sí,Presencial,4,Aprobado
+202,EST-1202,Sistemas,Semestre 1,27,Femenino,Lima,Colegio Privado,4.0,0,14.1,83.6,0,No,Sí,Semipresencial,3,Aprobado
+203,EST-1203,Sistemas,Semestre 8,23,Masculino,Trujillo,Colegio Privado,4.7,0,13.8,95.3,1,No,Sí,Virtual,2,Aprobado
+204,EST-1204,Derecho,Semestre 8,28,Masculino,Lima,CEBA,6.5,4,14.3,71.0,2,No,Sí,Semipresencial,5,Aprobado
+205,EST-1205,Derecho,Semestre 10,19,Masculino,Cusco,Colegio Privado,3.3,0,19.4,88.4,0,Sí,Sí,Presencial,4,Aprobado
+206,EST-1206,Contabilidad,Semestre 7,25,Masculino,Chiclayo,Colegio Nacional,6.1,4,13.0,97.4,0,No,Sí,Virtual,1,Aprobado
+207,EST-1207,Sistemas,Semestre 9,19,Masculino,Trujillo,Colegio Privado,5.2,0,13.9,63.6,2,Sí,Sí,Semipresencial,3,Aprobado
+208,EST-1208,Medicina,Semestre 2,24,Femenino,Lima,Colegio Nacional,5.5,4,15.2,73.6,0,No,No,Virtual,5,Aprobado
+209,EST-1209,Contabilidad,Semestre 7,19,Masculino,Lima,CEBA,4.9,0,14.9,67.8,1,No,Sí,Presencial,1,Aprobado
+210,EST-1210,Psicología,Semestre 10,18,Masculino,Chiclayo,Colegio Privado,4.5,0,15.8,88.8,2,Sí,No,Virtual,5,Aprobado
+211,EST-1211,Administración,Semestre 4,29,Masculino,Trujillo,Colegio Nacional,4.2,4,17.2,97.8,0,No,No,Semipresencial,4,Aprobado
+212,EST-1212,Contabilidad,Semestre 5,27,Masculino,Arequipa,Colegio Privado,2.9,4,16.7,85.3,0,No,Sí,Semipresencial,1,Aprobado
+213,EST-1213,Contabilidad,Semestre 10,22,Femenino,Arequipa,CEBA,2.2,8,15.4,98.8,0,No,Sí,Virtual,5,Aprobado
+214,EST-1214,Psicología,Semestre 3,22,Masculino,Trujillo,Colegio Nacional,4.6,4,13.4,65.4,0,Sí,No,Presencial,3,Aprobado
+215,EST-1215,Ingeniería Industrial,Semestre 2,23,Femenino,Chiclayo,CEBA,1.1,8,15.5,79.5,0,No,Sí,Virtual,2,Aprobado
+216,EST-1216,Administración,Semestre 3,27,Femenino,Lima,Colegio Nacional,7.3,0,16.3,63.7,0,No,Sí,Semipresencial,1,Aprobado
+217,EST-1217,Medicina,Semestre 1,26,Masculino,Cusco,Colegio Privado,7.1,0,10.2,59.8,0,No,Sí,Presencial,1,Desaprobado
+218,EST-1218,Ingeniería Industrial,Semestre 7,24,Femenino,Chiclayo,Colegio Privado,6.6,4,14.4,58.3,0,No,No,Presencial,4,Aprobado
+219,EST-1219,Contabilidad,Semestre 3,17,Masculino,Arequipa,CEBA,7.3,0,11.6,93.5,0,No,Sí,Semipresencial,4,Aprobado
+220,EST-1220,Ingeniería Industrial,Semestre 5,20,Masculino,Arequipa,Colegio Nacional,5.2,8,10.5,56.0,2,No,Sí,Virtual,3,Desaprobado
+221,EST-1221,Administración,Semestre 3,18,Femenino,Cusco,CEBA,6.1,0,15.3,76.7,0,No,Sí,Virtual,4,Aprobado
+222,EST-1222,Contabilidad,Semestre 4,19,Femenino,Arequipa,Colegio Nacional,2.4,0,12.8,93.1,0,No,Sí,Semipresencial,5,Aprobado
+223,EST-1223,Psicología,Semestre 8,24,Masculino,Cusco,Colegio Nacional,4.0,0,14.9,82.3,1,No,Sí,Presencial,3,Aprobado
+224,EST-1224,Contabilidad,Semestre 9,26,Masculino,Arequipa,Colegio Privado,3.9,8,10.3,92.2,2,No,No,Virtual,1,Desaprobado
+225,EST-1225,Contabilidad,Semestre 3,20,Femenino,Piura,Colegio Privado,1.5,0,10.5,60.5,0,Sí,Sí,Presencial,2,Desaprobado
+226,EST-1226,Ingeniería Industrial,Semestre 9,23,Femenino,Chiclayo,Colegio Privado,3.0,0,16.6,78.7,0,No,Sí,Virtual,5,Aprobado
+227,EST-1227,Administración,Semestre 6,20,Femenino,Piura,Colegio Privado,1.3,4,5.9,74.0,0,No,Sí,Presencial,5,Desaprobado
+228,EST-1228,Ingeniería Industrial,Semestre 10,21,Masculino,Piura,CEBA,1.1,8,13.6,99.5,1,No,Sí,Presencial,4,Aprobado
+229,EST-1229,Medicina,Semestre 6,17,Masculino,Piura,Colegio Privado,1.5,0,17.2,87.5,0,No,Sí,Virtual,4,Aprobado
+230,EST-1230,Ingeniería Industrial,Semestre 10,23,Masculino,Lima,Colegio Nacional,3.1,4,16.0,77.2,0,No,Sí,Presencial,1,Aprobado
+231,EST-1231,Contabilidad,Semestre 2,30,Masculino,Lima,Colegio Nacional,5.8,4,13.7,87.6,0,Sí,Sí,Virtual,3,Aprobado
+232,EST-1232,Contabilidad,Semestre 2,22,Masculino,Trujillo,Colegio Nacional,5.8,4,14.6,67.1,0,No,No,Semipresencial,1,Aprobado
+233,EST-1233,Medicina,Semestre 7,24,Masculino,Trujillo,Colegio Privado,5.7,8,10.3,84.8,0,No,No,Semipresencial,2,Desaprobado
+234,EST-1234,Contabilidad,Semestre 2,25,Masculino,Arequipa,Colegio Nacional,6.8,0,12.9,84.7,0,Sí,Sí,Semipresencial,4,Aprobado
+235,EST-1235,Psicología,Semestre 4,30,Masculino,Piura,Colegio Nacional,3.7,4,14.9,81.6,2,No,Sí,Presencial,4,Aprobado
+236,EST-1236,Contabilidad,Semestre 4,23,Femenino,Arequipa,CEBA,7.8,8,14.5,78.1,1,No,Sí,Virtual,3,Aprobado
+237,EST-1237,Medicina,Semestre 10,18,Femenino,Chiclayo,CEBA,2.0,0,16.4,65.8,1,No,Sí,Virtual,1,Aprobado
+238,EST-1238,Contabilidad,Semestre 6,18,Femenino,Piura,Colegio Privado,7.5,0,10.6,58.8,1,No,Sí,Presencial,4,Desaprobado
+239,EST-1239,Contabilidad,Semestre 8,22,Femenino,Piura,Colegio Privado,1.7,4,13.2,68.2,1,No,Sí,Presencial,5,Aprobado
+240,EST-1240,Medicina,Semestre 1,20,Masculino,Trujillo,Colegio Nacional,7.7,0,10.9,60.2,0,No,Sí,Semipresencial,1,Desaprobado
+241,EST-1241,Psicología,Semestre 7,23,Masculino,Piura,CEBA,1.7,0,12.0,64.2,0,No,Sí,Semipresencial,1,Aprobado
+242,EST-1242,Medicina,Semestre 8,21,Femenino,Arequipa,Colegio Nacional,7.0,0,13.5,62.7,0,No,Sí,Semipresencial,3,Aprobado
+243,EST-1243,Psicología,Semestre 8,22,Masculino,Cusco,Colegio Nacional,1.1,0,14.6,89.2,0,No,No,Virtual,5,Aprobado
+244,EST-1244,Ingeniería Industrial,Semestre 2,30,Masculino,Trujillo,CEBA,1.1,0,12.5,92.6,2,No,Sí,Virtual,1,Aprobado
+245,EST-1245,Psicología,Semestre 8,28,Femenino,Lima,Colegio Privado,3.5,8,13.4,71.4,0,No,Sí,Semipresencial,3,Aprobado
+246,EST-1246,Medicina,Semestre 9,27,Masculino,Piura,CEBA,1.1,4,16.4,93.5,0,No,No,Semipresencial,1,Aprobado
+247,EST-1247,Contabilidad,Semestre 7,20,Femenino,Trujillo,Colegio Privado,6.2,0,15.6,59.9,0,No,Sí,Semipresencial,3,Aprobado
+248,EST-1248,Contabilidad,Semestre 7,21,Femenino,Trujillo,Colegio Nacional,2.3,8,12.3,78.4,0,Sí,No,Presencial,4,Aprobado
+249,EST-1249,Medicina,Semestre 8,19,Masculino,Trujillo,Colegio Nacional,4.3,0,17.3,83.1,0,No,No,Virtual,3,Aprobado
+250,EST-1250,Administración,Semestre 1,21,Masculino,Lima,Colegio Privado,6.8,0,18.8,57.4,0,Sí,No,Presencial,3,Aprobado
+251,EST-1251,Contabilidad,Semestre 6,29,Masculino,Lima,Colegio Privado,7.0,8,14.1,67.2,0,No,Sí,Virtual,3,Aprobado
+252,EST-1252,Sistemas,Semestre 4,27,Femenino,Arequipa,CEBA,5.5,4,14.4,73.0,0,No,Sí,Virtual,5,Aprobado
+253,EST-1253,Sistemas,Semestre 6,26,Femenino,Piura,Colegio Nacional,2.0,0,13.5,64.0,0,Sí,Sí,Virtual,5,Aprobado
+254,EST-1254,Ingeniería Industrial,Semestre 7,19,Femenino,Cusco,Colegio Privado,4.7,0,16.1,86.2,2,No,No,Virtual,3,Aprobado
+255,EST-1255,Ingeniería Industrial,Semestre 8,25,Femenino,Lima,Colegio Privado,1.2,4,14.7,95.8,0,No,Sí,Presencial,5,Aprobado
+256,EST-1256,Medicina,Semestre 7,17,Masculino,Trujillo,CEBA,4.2,0,14.2,89.3,2,No,Sí,Presencial,1,Aprobado
+257,EST-1257,Derecho,Semestre 6,18,Masculino,Piura,CEBA,6.8,0,10.0,93.9,0,Sí,Sí,Virtual,5,Desaprobado
+258,EST-1258,Administración,Semestre 3,27,Masculino,Lima,Colegio Nacional,5.5,0,12.0,68.5,0,Sí,No,Presencial,5,Aprobado
+259,EST-1259,Derecho,Semestre 3,18,Masculino,Trujillo,Colegio Privado,4.6,0,13.5,56.1,2,No,No,Virtual,1,Aprobado
+260,EST-1260,Sistemas,Semestre 3,20,Masculino,Chiclayo,Colegio Nacional,6.9,8,14.7,66.7,2,No,Sí,Presencial,4,Aprobado
+261,EST-1261,Sistemas,Semestre 3,28,Femenino,Trujillo,CEBA,5.6,0,9.6,64.0,1,No,Sí,Virtual,1,Desaprobado
+262,EST-1262,Psicología,Semestre 7,28,Femenino,Lima,CEBA,6.6,4,13.2,73.8,1,No,Sí,Virtual,3,Aprobado
+263,EST-1263,Derecho,Semestre 1,21,Masculino,Arequipa,Colegio Privado,1.2,8,8.4,71.0,0,No,No,Semipresencial,3,Desaprobado
+264,EST-1264,Administración,Semestre 9,22,Femenino,Cusco,CEBA,7.3,8,15.4,72.6,0,No,Sí,Presencial,3,Aprobado
+265,EST-1265,Sistemas,Semestre 5,29,Femenino,Piura,CEBA,5.6,4,17.8,76.8,1,No,Sí,Virtual,2,Aprobado
+266,EST-1266,Derecho,Semestre 10,30,Femenino,Chiclayo,Colegio Privado,3.8,0,15.5,56.3,0,No,Sí,Virtual,1,Aprobado
+267,EST-1267,Sistemas,Semestre 4,29,Femenino,Lima,Colegio Nacional,7.4,0,17.6,87.8,1,No,Sí,Semipresencial,1,Aprobado
+268,EST-1268,Psicología,Semestre 2,29,Masculino,Chiclayo,CEBA,3.6,0,16.7,96.6,0,Sí,No,Semipresencial,4,Aprobado
+269,EST-1269,Administración,Semestre 4,21,Masculino,Chiclayo,CEBA,4.4,0,14.1,74.5,2,No,Sí,Presencial,5,Aprobado
+270,EST-1270,Ingeniería Industrial,Semestre 4,29,Femenino,Arequipa,Colegio Nacional,2.0,0,17.6,71.2,1,Sí,Sí,Semipresencial,2,Aprobado
+271,EST-1271,Derecho,Semestre 8,22,Femenino,Lima,Colegio Nacional,3.5,8,16.2,74.7,1,Sí,Sí,Virtual,2,Aprobado
+272,EST-1272,Ingeniería Industrial,Semestre 4,26,Masculino,Arequipa,Colegio Privado,4.8,0,9.9,65.1,0,No,No,Presencial,3,Desaprobado
+273,EST-1273,Derecho,Semestre 9,20,Masculino,Trujillo,Colegio Privado,7.0,8,11.0,57.5,0,No,Sí,Virtual,1,Aprobado
+274,EST-1274,Contabilidad,Semestre 4,29,Masculino,Piura,CEBA,1.4,0,13.5,79.6,0,Sí,Sí,Semipresencial,4,Aprobado
+275,EST-1275,Contabilidad,Semestre 1,18,Masculino,Lima,Colegio Nacional,7.6,0,10.7,58.6,2,No,Sí,Virtual,3,Desaprobado
+276,EST-1276,Administración,Semestre 9,27,Masculino,Piura,CEBA,3.5,4,11.5,68.7,0,Sí,Sí,Virtual,1,Aprobado
+277,EST-1277,Derecho,Semestre 1,24,Femenino,Trujillo,Colegio Nacional,1.4,4,12.6,74.2,0,Sí,No,Virtual,1,Aprobado
+278,EST-1278,Ingeniería Industrial,Semestre 7,20,Masculino,Lima,Colegio Nacional,2.6,8,11.0,55.5,1,Sí,Sí,Presencial,2,Aprobado
+279,EST-1279,Administración,Semestre 8,21,Masculino,Lima,Colegio Privado,1.3,0,9.3,99.9,0,No,No,Semipresencial,1,Desaprobado
+280,EST-1280,Psicología,Semestre 4,28,Femenino,Chiclayo,Colegio Nacional,6.1,0,10.3,95.4,0,No,Sí,Semipresencial,3,Desaprobado
+281,EST-1281,Contabilidad,Semestre 5,28,Masculino,Arequipa,CEBA,4.8,0,18.6,86.7,2,No,Sí,Presencial,1,Aprobado
+282,EST-1282,Medicina,Semestre 5,25,Femenino,Lima,Colegio Nacional,2.5,0,15.3,87.6,0,Sí,Sí,Virtual,4,Aprobado
+283,EST-1283,Contabilidad,Semestre 1,21,Femenino,Cusco,Colegio Privado,5.1,0,14.0,67.6,2,No,No,Presencial,1,Aprobado
+284,EST-1284,Administración,Semestre 4,23,Femenino,Trujillo,CEBA,2.3,4,12.6,79.0,0,Sí,Sí,Presencial,1,Aprobado
+285,EST-1285,Contabilidad,Semestre 1,28,Femenino,Cusco,CEBA,6.8,4,16.4,96.8,0,Sí,No,Semipresencial,3,Aprobado
+286,EST-1286,Sistemas,Semestre 10,25,Femenino,Lima,Colegio Nacional,2.8,4,10.2,76.0,0,No,Sí,Semipresencial,3,Desaprobado
+287,EST-1287,Contabilidad,Semestre 5,26,Femenino,Trujillo,Colegio Nacional,3.8,8,13.2,66.3,2,Sí,Sí,Virtual,3,Aprobado
+288,EST-1288,Ingeniería Industrial,Semestre 8,24,Masculino,Trujillo,CEBA,1.1,0,15.5,98.5,1,No,No,Semipresencial,1,Aprobado
+289,EST-1289,Ingeniería Industrial,Semestre 6,24,Masculino,Chiclayo,Colegio Nacional,2.3,0,13.3,65.2,0,No,Sí,Presencial,2,Aprobado
+290,EST-1290,Sistemas,Semestre 9,24,Masculino,Chiclayo,Colegio Privado,5.1,0,16.4,79.9,0,Sí,Sí,Semipresencial,3,Aprobado
+291,EST-1291,Derecho,Semestre 1,20,Masculino,Chiclayo,Colegio Privado,3.4,0,12.3,58.5,0,No,Sí,Virtual,4,Aprobado
+292,EST-1292,Ingeniería Industrial,Semestre 3,22,Masculino,Arequipa,Colegio Privado,5.2,0,13.4,70.1,1,No,No,Presencial,3,Aprobado
+293,EST-1293,Administración,Semestre 5,26,Masculino,Chiclayo,CEBA,1.2,8,14.0,87.2,2,No,Sí,Presencial,4,Aprobado
+294,EST-1294,Sistemas,Semestre 7,27,Masculino,Piura,Colegio Privado,1.5,0,15.6,98.1,0,No,Sí,Semipresencial,5,Aprobado
+295,EST-1295,Derecho,Semestre 9,24,Femenino,Chiclayo,Colegio Nacional,3.2,0,14.6,66.0,0,No,Sí,Semipresencial,4,Aprobado
+296,EST-1296,Psicología,Semestre 4,28,Masculino,Cusco,Colegio Privado,7.7,4,11.7,71.3,0,Sí,Sí,Presencial,4,Aprobado
+297,EST-1297,Sistemas,Semestre 10,30,Femenino,Lima,Colegio Nacional,7.9,8,13.7,85.3,0,No,Sí,Virtual,3,Aprobado
+298,EST-1298,Derecho,Semestre 7,19,Masculino,Lima,Colegio Privado,5.0,0,19.0,83.5,0,No,No,Virtual,1,Aprobado
+299,EST-1299,Medicina,Semestre 9,24,Femenino,Cusco,Colegio Privado,6.2,0,16.7,56.1,0,Sí,Sí,Presencial,5,Aprobado
+300,EST-1300,Medicina,Semestre 7,25,Femenino,Cusco,Colegio Privado,2.7,0,10.0,60.4,0,Sí,Sí,Semipresencial,1,Desaprobado
+301,EST-1301,Medicina,Semestre 8,30,Femenino,Chiclayo,CEBA,4.0,4,12.2,87.6,2,Sí,Sí,Virtual,1,Aprobado
+302,EST-1302,Contabilidad,Semestre 7,24,Femenino,Lima,CEBA,2.2,8,9.6,67.6,0,No,Sí,Semipresencial,4,Desaprobado
+303,EST-1303,Derecho,Semestre 9,25,Femenino,Piura,CEBA,6.9,4,13.0,89.1,0,Sí,Sí,Virtual,4,Aprobado
+304,EST-1304,Contabilidad,Semestre 2,21,Femenino,Piura,Colegio Nacional,2.2,0,15.9,67.3,1,No,Sí,Presencial,3,Aprobado
+305,EST-1305,Administración,Semestre 5,18,Masculino,Trujillo,Colegio Nacional,2.4,0,15.7,56.2,0,No,Sí,Virtual,4,Aprobado
+306,EST-1306,Psicología,Semestre 10,28,Femenino,Cusco,Colegio Privado,4.1,0,9.9,92.4,0,Sí,Sí,Presencial,4,Desaprobado
+307,EST-1307,Contabilidad,Semestre 3,28,Femenino,Trujillo,Colegio Privado,5.7,0,14.9,65.0,0,No,Sí,Semipresencial,5,Aprobado
+308,EST-1308,Medicina,Semestre 9,29,Femenino,Arequipa,CEBA,1.5,0,9.6,95.2,0,No,Sí,Semipresencial,5,Desaprobado
+309,EST-1309,Medicina,Semestre 1,27,Femenino,Arequipa,CEBA,1.1,0,9.2,64.9,0,No,No,Virtual,2,Desaprobado
+310,EST-1310,Administración,Semestre 5,20,Femenino,Piura,CEBA,5.4,0,10.9,97.8,0,Sí,No,Presencial,1,Desaprobado
+311,EST-1311,Ingeniería Industrial,Semestre 3,23,Femenino,Chiclayo,Colegio Privado,5.8,8,11.1,83.7,1,No,Sí,Virtual,2,Aprobado
+312,EST-1312,Derecho,Semestre 7,22,Femenino,Arequipa,CEBA,4.8,0,15.8,59.3,0,No,No,Virtual,4,Aprobado
+313,EST-1313,Administración,Semestre 2,24,Masculino,Trujillo,Colegio Privado,7.7,0,12.1,60.8,1,No,No,Semipresencial,2,Aprobado
+314,EST-1314,Sistemas,Semestre 4,29,Femenino,Cusco,Colegio Privado,3.9,8,15.6,89.7,0,No,No,Virtual,4,Aprobado
+315,EST-1315,Contabilidad,Semestre 1,24,Femenino,Arequipa,CEBA,6.1,0,13.0,75.1,0,No,Sí,Semipresencial,1,Aprobado
+316,EST-1316,Medicina,Semestre 1,17,Masculino,Trujillo,CEBA,6.6,0,12.9,59.1,0,No,Sí,Presencial,1,Aprobado
+317,EST-1317,Sistemas,Semestre 3,25,Masculino,Lima,CEBA,3.8,0,13.1,71.8,1,No,Sí,Presencial,1,Aprobado
+318,EST-1318,Psicología,Semestre 9,29,Femenino,Chiclayo,Colegio Nacional,4.4,0,14.9,67.7,0,No,Sí,Virtual,1,Aprobado
+319,EST-1319,Administración,Semestre 7,30,Masculino,Lima,CEBA,6.2,0,14.1,77.7,1,Sí,Sí,Semipresencial,5,Aprobado
+320,EST-1320,Administración,Semestre 7,30,Femenino,Arequipa,Colegio Nacional,5.2,0,12.7,90.3,1,Sí,Sí,Virtual,3,Aprobado
+321,EST-1321,Psicología,Semestre 10,23,Femenino,Chiclayo,Colegio Privado,3.0,0,13.9,67.5,0,No,No,Virtual,1,Aprobado
+322,EST-1322,Medicina,Semestre 9,18,Femenino,Cusco,CEBA,4.2,0,16.0,81.0,0,No,Sí,Presencial,4,Aprobado
+323,EST-1323,Contabilidad,Semestre 5,19,Femenino,Piura,Colegio Privado,6.7,0,14.6,62.6,1,No,Sí,Semipresencial,2,Aprobado
+324,EST-1324,Sistemas,Semestre 10,20,Femenino,Chiclayo,CEBA,1.4,4,13.3,66.3,0,No,Sí,Semipresencial,1,Aprobado
+325,EST-1325,Sistemas,Semestre 7,17,Femenino,Chiclayo,Colegio Privado,2.9,0,14.3,77.0,1,No,Sí,Semipresencial,3,Aprobado
+326,EST-1326,Sistemas,Semestre 9,28,Masculino,Arequipa,CEBA,7.9,0,16.6,96.5,1,Sí,No,Semipresencial,2,Aprobado
+327,EST-1327,Administración,Semestre 2,20,Femenino,Cusco,Colegio Nacional,4.1,0,16.0,62.7,2,No,Sí,Virtual,5,Aprobado
+328,EST-1328,Psicología,Semestre 2,21,Femenino,Piura,CEBA,6.0,0,14.1,78.5,2,No,Sí,Presencial,2,Aprobado
+329,EST-1329,Medicina,Semestre 10,22,Femenino,Cusco,Colegio Nacional,4.6,0,11.8,69.9,0,No,No,Presencial,1,Aprobado
+330,EST-1330,Ingeniería Industrial,Semestre 8,17,Masculino,Piura,Colegio Privado,3.2,0,13.8,63.4,0,No,Sí,Semipresencial,1,Aprobado
+331,EST-1331,Ingeniería Industrial,Semestre 3,22,Femenino,Trujillo,CEBA,5.5,0,13.3,63.7,0,No,Sí,Semipresencial,3,Aprobado
+332,EST-1332,Ingeniería Industrial,Semestre 4,26,Femenino,Trujillo,CEBA,2.1,0,13.8,67.6,0,Sí,Sí,Semipresencial,5,Aprobado
+333,EST-1333,Contabilidad,Semestre 10,29,Masculino,Arequipa,Colegio Nacional,6.2,8,12.1,62.6,0,No,Sí,Virtual,5,Aprobado
+334,EST-1334,Contabilidad,Semestre 1,18,Femenino,Trujillo,CEBA,7.3,0,11.0,57.3,2,No,No,Presencial,4,Aprobado
+335,EST-1335,Derecho,Semestre 4,23,Femenino,Chiclayo,Colegio Nacional,3.6,4,12.9,92.7,0,Sí,Sí,Virtual,2,Aprobado
+336,EST-1336,Psicología,Semestre 9,24,Masculino,Trujillo,Colegio Privado,5.9,0,11.2,85.8,2,No,Sí,Semipresencial,2,Aprobado
+337,EST-1337,Medicina,Semestre 6,23,Femenino,Trujillo,CEBA,2.5,8,17.5,63.6,0,No,Sí,Presencial,2,Aprobado
+338,EST-1338,Derecho,Semestre 1,21,Femenino,Chiclayo,Colegio Privado,3.3,0,9.6,96.2,2,Sí,Sí,Virtual,1,Desaprobado
+339,EST-1339,Medicina,Semestre 1,28,Femenino,Chiclayo,CEBA,2.8,0,18.1,93.8,1,No,No,Semipresencial,2,Aprobado
+340,EST-1340,Ingeniería Industrial,Semestre 2,22,Masculino,Lima,Colegio Privado,1.2,0,12.7,86.8,0,No,Sí,Semipresencial,4,Aprobado
+341,EST-1341,Contabilidad,Semestre 1,18,Femenino,Piura,Colegio Nacional,7.0,0,12.7,84.5,0,No,Sí,Semipresencial,2,Aprobado
+342,EST-1342,Psicología,Semestre 7,30,Masculino,Cusco,Colegio Nacional,5.7,0,18.3,57.9,2,No,Sí,Virtual,1,Aprobado
+343,EST-1343,Administración,Semestre 10,28,Femenino,Cusco,CEBA,4.5,0,10.3,97.3,0,No,Sí,Semipresencial,1,Desaprobado
+344,EST-1344,Derecho,Semestre 2,24,Masculino,Arequipa,Colegio Nacional,1.6,0,9.9,63.2,0,No,Sí,Presencial,5,Desaprobado
+345,EST-1345,Psicología,Semestre 6,18,Femenino,Chiclayo,Colegio Privado,7.1,0,15.5,85.6,0,No,Sí,Presencial,1,Aprobado
+346,EST-1346,Administración,Semestre 5,26,Femenino,Chiclayo,Colegio Privado,3.2,0,12.8,92.6,0,No,Sí,Virtual,3,Aprobado
+347,EST-1347,Psicología,Semestre 2,22,Masculino,Chiclayo,Colegio Privado,5.1,0,13.9,92.3,0,Sí,No,Virtual,2,Aprobado
+348,EST-1348,Administración,Semestre 5,22,Masculino,Cusco,Colegio Privado,5.9,8,10.5,79.8,0,Sí,Sí,Presencial,3,Desaprobado
+349,EST-1349,Derecho,Semestre 2,27,Femenino,Lima,Colegio Nacional,5.4,4,15.6,71.8,1,Sí,Sí,Virtual,1,Aprobado
+350,EST-1350,Contabilidad,Semestre 8,22,Masculino,Lima,Colegio Privado,5.5,0,16.1,63.4,0,No,Sí,Semipresencial,4,Aprobado
+351,EST-1351,Derecho,Semestre 8,26,Femenino,Lima,Colegio Nacional,5.9,4,11.7,87.6,2,No,No,Semipresencial,4,Aprobado
+352,EST-1352,Psicología,Semestre 2,23,Masculino,Piura,Colegio Nacional,6.4,8,13.8,73.0,0,No,Sí,Presencial,3,Aprobado
+353,EST-1353,Sistemas,Semestre 6,17,Masculino,Chiclayo,Colegio Nacional,7.8,0,11.9,91.1,1,No,Sí,Presencial,4,Aprobado
+354,EST-1354,Contabilidad,Semestre 3,21,Femenino,Lima,Colegio Privado,1.6,0,17.5,93.6,1,Sí,Sí,Presencial,2,Aprobado
+355,EST-1355,Ingeniería Industrial,Semestre 6,24,Masculino,Trujillo,Colegio Nacional,4.8,4,11.8,85.1,1,No,Sí,Virtual,4,Aprobado
+356,EST-1356,Contabilidad,Semestre 6,30,Masculino,Arequipa,CEBA,5.7,4,8.3,81.9,2,Sí,Sí,Presencial,4,Desaprobado
+357,EST-1357,Contabilidad,Semestre 4,22,Masculino,Arequipa,Colegio Privado,3.4,0,10.3,96.2,0,No,No,Virtual,2,Desaprobado
+358,EST-1358,Contabilidad,Semestre 2,23,Femenino,Cusco,Colegio Nacional,5.6,4,10.8,61.8,0,No,No,Presencial,1,Desaprobado
+359,EST-1359,Medicina,Semestre 7,25,Masculino,Piura,CEBA,6.8,4,14.3,88.0,1,Sí,Sí,Virtual,3,Aprobado
+360,EST-1360,Ingeniería Industrial,Semestre 8,24,Masculino,Piura,Colegio Privado,5.6,4,11.3,74.0,0,No,No,Semipresencial,3,Aprobado
+361,EST-1361,Sistemas,Semestre 6,24,Masculino,Trujillo,CEBA,6.0,8,14.7,63.0,1,No,Sí,Semipresencial,2,Aprobado
+362,EST-1362,Administración,Semestre 5,25,Femenino,Cusco,Colegio Privado,6.7,4,13.3,74.6,1,No,Sí,Presencial,1,Aprobado
+363,EST-1363,Medicina,Semestre 10,22,Femenino,Lima,Colegio Privado,2.8,0,11.6,56.1,0,No,Sí,Virtual,3,Aprobado
+364,EST-1364,Medicina,Semestre 5,17,Masculino,Piura,Colegio Nacional,5.2,0,9.7,71.1,0,No,Sí,Presencial,2,Desaprobado
+365,EST-1365,Medicina,Semestre 3,24,Femenino,Trujillo,Colegio Nacional,4.0,0,11.9,82.8,2,No,Sí,Presencial,1,Aprobado
+366,EST-1366,Medicina,Semestre 10,27,Femenino,Lima,Colegio Nacional,6.7,0,15.8,72.2,0,No,Sí,Semipresencial,4,Aprobado
+367,EST-1367,Medicina,Semestre 5,27,Masculino,Chiclayo,Colegio Nacional,6.2,0,14.9,60.2,0,No,Sí,Virtual,5,Aprobado
+368,EST-1368,Psicología,Semestre 10,20,Femenino,Arequipa,CEBA,6.3,4,11.2,67.4,0,No,Sí,Virtual,5,Aprobado
+369,EST-1369,Ingeniería Industrial,Semestre 5,23,Masculino,Chiclayo,Colegio Privado,2.4,4,12.4,75.8,0,Sí,Sí,Presencial,2,Aprobado
+370,EST-1370,Derecho,Semestre 2,21,Femenino,Cusco,CEBA,6.1,8,11.8,92.2,2,No,Sí,Presencial,5,Aprobado
+371,EST-1371,Contabilidad,Semestre 6,22,Femenino,Lima,CEBA,3.4,4,16.3,77.5,2,No,No,Semipresencial,3,Aprobado
+372,EST-1372,Medicina,Semestre 2,24,Femenino,Cusco,CEBA,4.9,0,17.5,58.7,2,No,Sí,Virtual,3,Aprobado
+373,EST-1373,Administración,Semestre 1,26,Femenino,Piura,Colegio Nacional,5.1,8,11.9,99.8,0,No,No,Virtual,2,Aprobado
+374,EST-1374,Sistemas,Semestre 10,18,Femenino,Piura,Colegio Privado,1.7,0,15.6,64.8,0,No,Sí,Virtual,2,Aprobado
+375,EST-1375,Psicología,Semestre 4,26,Femenino,Cusco,Colegio Privado,3.0,0,11.0,85.9,0,No,Sí,Virtual,4,Aprobado
+376,EST-1376,Sistemas,Semestre 3,19,Femenino,Piura,CEBA,3.8,0,10.8,55.2,0,No,Sí,Virtual,1,Desaprobado
+377,EST-1377,Psicología,Semestre 7,20,Masculino,Arequipa,CEBA,5.5,8,14.1,77.7,0,No,Sí,Semipresencial,3,Aprobado
+378,EST-1378,Medicina,Semestre 8,18,Femenino,Trujillo,CEBA,7.7,0,16.9,56.0,2,No,Sí,Presencial,2,Aprobado
+379,EST-1379,Psicología,Semestre 3,28,Femenino,Arequipa,Colegio Nacional,7.4,0,14.1,56.4,2,No,No,Virtual,2,Aprobado
+380,EST-1380,Medicina,Semestre 9,18,Masculino,Chiclayo,Colegio Nacional,6.6,0,14.2,92.7,0,No,No,Semipresencial,1,Aprobado
+381,EST-1381,Sistemas,Semestre 7,25,Femenino,Chiclayo,Colegio Nacional,8.0,4,15.8,66.7,2,Sí,Sí,Virtual,4,Aprobado
+382,EST-1382,Sistemas,Semestre 7,30,Masculino,Arequipa,Colegio Privado,6.1,0,14.6,71.4,2,No,No,Semipresencial,1,Aprobado
+383,EST-1383,Medicina,Semestre 2,19,Femenino,Chiclayo,CEBA,3.6,0,12.7,65.9,1,No,Sí,Presencial,1,Aprobado
+384,EST-1384,Medicina,Semestre 8,24,Femenino,Piura,Colegio Nacional,6.3,0,12.3,70.4,1,No,No,Presencial,3,Aprobado
+385,EST-1385,Derecho,Semestre 3,21,Femenino,Arequipa,CEBA,1.2,0,9.9,68.8,0,No,No,Semipresencial,4,Desaprobado
+386,EST-1386,Administración,Semestre 3,26,Femenino,Arequipa,CEBA,3.0,4,12.0,66.6,0,Sí,Sí,Presencial,5,Aprobado
+387,EST-1387,Contabilidad,Semestre 5,28,Femenino,Cusco,Colegio Privado,4.6,8,10.6,62.7,0,No,Sí,Semipresencial,5,Desaprobado
+388,EST-1388,Sistemas,Semestre 3,25,Femenino,Arequipa,Colegio Nacional,4.4,4,15.4,95.4,0,Sí,Sí,Presencial,2,Aprobado
+389,EST-1389,Derecho,Semestre 5,29,Masculino,Cusco,CEBA,6.1,0,12.1,75.7,0,No,Sí,Presencial,3,Aprobado
+390,EST-1390,Derecho,Semestre 6,18,Masculino,Arequipa,Colegio Privado,2.9,0,11.6,98.3,2,Sí,Sí,Semipresencial,4,Aprobado
+391,EST-1391,Medicina,Semestre 3,27,Masculino,Chiclayo,Colegio Nacional,7.0,0,12.5,56.8,2,No,Sí,Presencial,1,Aprobado
+392,EST-1392,Contabilidad,Semestre 9,17,Masculino,Trujillo,CEBA,2.5,0,10.9,66.0,2,No,No,Presencial,1,Desaprobado
+393,EST-1393,Psicología,Semestre 4,18,Masculino,Piura,Colegio Privado,4.1,0,12.4,81.5,2,No,Sí,Presencial,5,Aprobado
+394,EST-1394,Sistemas,Semestre 8,27,Femenino,Cusco,CEBA,2.4,8,13.7,89.0,0,No,No,Presencial,5,Aprobado
+395,EST-1395,Derecho,Semestre 6,24,Masculino,Cusco,Colegio Nacional,4.6,0,13.2,70.4,2,No,No,Virtual,1,Aprobado
+396,EST-1396,Psicología,Semestre 9,24,Masculino,Arequipa,Colegio Nacional,2.1,0,16.6,89.2,0,Sí,No,Presencial,3,Aprobado
+397,EST-1397,Contabilidad,Semestre 4,25,Masculino,Cusco,Colegio Nacional,3.1,8,9.8,96.7,0,No,Sí,Presencial,2,Desaprobado
+398,EST-1398,Medicina,Semestre 10,19,Femenino,Cusco,Colegio Privado,3.3,0,14.2,78.2,1,No,Sí,Virtual,2,Aprobado
+399,EST-1399,Contabilidad,Semestre 3,22,Femenino,Trujillo,CEBA,6.1,0,11.0,72.7,1,Sí,No,Presencial,1,Aprobado
+400,EST-1400,Sistemas,Semestre 8,21,Femenino,Cusco,Colegio Privado,1.1,0,14.3,64.4,0,No,Sí,Virtual,1,Aprobado
+401,EST-1401,Derecho,Semestre 9,28,Femenino,Chiclayo,CEBA,2.4,0,11.5,67.3,0,No,Sí,Virtual,3,Aprobado
+402,EST-1402,Sistemas,Semestre 1,27,Masculino,Chiclayo,Colegio Privado,3.7,4,11.7,66.2,2,No,Sí,Virtual,1,Aprobado
+403,EST-1403,Contabilidad,Semestre 9,24,Femenino,Piura,Colegio Nacional,7.5,0,8.4,58.3,1,No,Sí,Semipresencial,5,Desaprobado
+404,EST-1404,Psicología,Semestre 2,20,Masculino,Chiclayo,CEBA,3.3,8,14.4,89.3,0,No,Sí,Semipresencial,2,Aprobado
+405,EST-1405,Sistemas,Semestre 6,22,Masculino,Chiclayo,CEBA,7.3,4,13.5,69.5,0,No,Sí,Virtual,3,Aprobado
+406,EST-1406,Derecho,Semestre 5,28,Masculino,Piura,Colegio Nacional,7.5,0,11.8,60.4,1,No,No,Semipresencial,4,Aprobado
+407,EST-1407,Ingeniería Industrial,Semestre 6,26,Femenino,Chiclayo,Colegio Nacional,4.1,0,18.4,69.7,2,No,Sí,Semipresencial,5,Aprobado
+408,EST-1408,Derecho,Semestre 2,18,Femenino,Piura,CEBA,7.8,0,12.2,90.1,2,No,Sí,Presencial,5,Aprobado
+409,EST-1409,Sistemas,Semestre 2,27,Femenino,Cusco,CEBA,4.0,0,8.4,99.7,0,No,Sí,Semipresencial,2,Desaprobado
+410,EST-1410,Ingeniería Industrial,Semestre 7,23,Femenino,Cusco,Colegio Nacional,5.0,0,14.6,83.1,1,Sí,Sí,Virtual,2,Aprobado
+411,EST-1411,Derecho,Semestre 4,27,Masculino,Arequipa,Colegio Privado,6.4,8,9.9,89.6,2,No,Sí,Presencial,2,Desaprobado
+412,EST-1412,Ingeniería Industrial,Semestre 2,25,Femenino,Arequipa,CEBA,5.2,0,14.5,90.1,2,No,Sí,Presencial,3,Aprobado
+413,EST-1413,Contabilidad,Semestre 4,19,Masculino,Cusco,Colegio Nacional,4.0,0,12.7,64.8,0,Sí,Sí,Virtual,4,Aprobado
+414,EST-1414,Psicología,Semestre 4,17,Masculino,Piura,CEBA,4.1,0,19.3,73.0,0,No,Sí,Semipresencial,1,Aprobado
+415,EST-1415,Ingeniería Industrial,Semestre 9,19,Masculino,Piura,Colegio Privado,6.3,0,15.6,82.2,0,No,Sí,Virtual,2,Aprobado
+416,EST-1416,Derecho,Semestre 5,18,Femenino,Trujillo,Colegio Privado,7.6,0,15.5,55.7,1,No,No,Presencial,1,Aprobado
+417,EST-1417,Sistemas,Semestre 7,27,Masculino,Arequipa,Colegio Nacional,3.1,0,10.8,94.4,0,No,Sí,Semipresencial,1,Desaprobado
+418,EST-1418,Administración,Semestre 1,25,Femenino,Arequipa,Colegio Privado,2.1,4,9.8,89.3,0,No,Sí,Presencial,3,Desaprobado
+419,EST-1419,Derecho,Semestre 3,19,Masculino,Trujillo,Colegio Privado,6.2,0,14.1,94.6,0,No,Sí,Semipresencial,4,Aprobado
+420,EST-1420,Sistemas,Semestre 6,21,Masculino,Cusco,Colegio Nacional,5.4,0,12.0,90.2,0,Sí,No,Semipresencial,1,Aprobado
+421,EST-1421,Sistemas,Semestre 7,26,Femenino,Cusco,Colegio Privado,6.1,0,13.7,95.4,0,No,Sí,Semipresencial,1,Aprobado
+422,EST-1422,Administración,Semestre 8,30,Femenino,Piura,CEBA,5.2,0,13.9,69.0,1,No,Sí,Semipresencial,3,Aprobado
+423,EST-1423,Psicología,Semestre 2,24,Femenino,Trujillo,CEBA,6.2,8,14.1,60.8,0,No,Sí,Presencial,1,Aprobado
+424,EST-1424,Administración,Semestre 4,21,Femenino,Trujillo,CEBA,2.3,0,15.2,69.8,1,No,Sí,Presencial,3,Aprobado
+425,EST-1425,Medicina,Semestre 10,30,Masculino,Cusco,Colegio Privado,1.2,4,10.5,99.1,0,No,Sí,Presencial,2,Desaprobado
+426,EST-1426,Psicología,Semestre 10,24,Femenino,Piura,Colegio Privado,7.0,0,10.2,83.3,2,No,No,Semipresencial,2,Desaprobado
+427,EST-1427,Ingeniería Industrial,Semestre 8,28,Femenino,Chiclayo,Colegio Nacional,3.0,8,15.5,95.2,0,No,No,Semipresencial,5,Aprobado
+428,EST-1428,Sistemas,Semestre 6,25,Femenino,Lima,Colegio Nacional,2.8,0,12.5,74.2,0,No,Sí,Semipresencial,2,Aprobado
+429,EST-1429,Administración,Semestre 5,30,Masculino,Arequipa,CEBA,3.4,4,6.9,58.7,2,No,No,Presencial,5,Desaprobado
+430,EST-1430,Administración,Semestre 1,28,Masculino,Chiclayo,CEBA,6.2,8,16.3,82.0,0,Sí,Sí,Presencial,5,Aprobado
+431,EST-1431,Administración,Semestre 6,18,Masculino,Cusco,Colegio Privado,5.8,0,10.2,65.2,0,No,Sí,Virtual,3,Desaprobado
+432,EST-1432,Psicología,Semestre 9,24,Femenino,Arequipa,CEBA,4.3,0,9.8,87.5,0,Sí,Sí,Semipresencial,3,Desaprobado
+433,EST-1433,Ingeniería Industrial,Semestre 10,17,Femenino,Piura,Colegio Nacional,6.3,0,15.3,62.2,0,No,Sí,Presencial,4,Aprobado
+434,EST-1434,Ingeniería Industrial,Semestre 6,20,Femenino,Arequipa,CEBA,7.7,0,15.7,61.3,1,Sí,Sí,Virtual,2,Aprobado
+435,EST-1435,Ingeniería Industrial,Semestre 6,27,Femenino,Arequipa,Colegio Nacional,1.8,0,9.3,81.9,0,No,Sí,Semipresencial,1,Desaprobado
+436,EST-1436,Contabilidad,Semestre 6,17,Masculino,Chiclayo,CEBA,3.7,0,12.8,95.1,0,No,No,Virtual,5,Aprobado
+437,EST-1437,Administración,Semestre 5,25,Masculino,Trujillo,CEBA,1.7,8,18.3,65.9,1,No,No,Semipresencial,1,Aprobado
+438,EST-1438,Contabilidad,Semestre 5,27,Masculino,Chiclayo,Colegio Privado,4.6,4,12.2,85.0,0,No,Sí,Presencial,1,Aprobado
+439,EST-1439,Psicología,Semestre 10,20,Masculino,Piura,CEBA,5.1,0,17.0,86.9,2,No,No,Presencial,1,Aprobado
+440,EST-1440,Ingeniería Industrial,Semestre 10,18,Femenino,Chiclayo,Colegio Privado,7.8,0,16.1,65.7,2,No,No,Virtual,1,Aprobado
+441,EST-1441,Sistemas,Semestre 10,25,Femenino,Lima,Colegio Privado,1.3,4,14.9,90.0,0,No,Sí,Virtual,1,Aprobado
+442,EST-1442,Medicina,Semestre 1,24,Femenino,Lima,Colegio Privado,6.9,0,10.3,71.1,0,No,Sí,Virtual,3,Desaprobado
+443,EST-1443,Sistemas,Semestre 5,29,Masculino,Trujillo,Colegio Privado,2.1,8,13.9,69.5,1,No,Sí,Semipresencial,4,Aprobado
+444,EST-1444,Medicina,Semestre 9,29,Femenino,Piura,Colegio Privado,6.9,0,10.4,69.2,0,Sí,Sí,Semipresencial,4,Desaprobado
+445,EST-1445,Sistemas,Semestre 3,23,Masculino,Arequipa,CEBA,2.4,4,10.8,95.3,0,No,Sí,Virtual,1,Desaprobado
+446,EST-1446,Medicina,Semestre 9,27,Masculino,Chiclayo,CEBA,4.9,8,17.2,79.2,1,Sí,Sí,Semipresencial,1,Aprobado
+447,EST-1447,Sistemas,Semestre 7,21,Masculino,Cusco,Colegio Nacional,2.0,0,11.0,96.5,0,No,Sí,Presencial,3,Aprobado
+448,EST-1448,Administración,Semestre 9,27,Masculino,Arequipa,Colegio Nacional,7.9,0,13.0,77.3,0,No,Sí,Virtual,4,Aprobado
+449,EST-1449,Ingeniería Industrial,Semestre 4,30,Femenino,Chiclayo,Colegio Privado,5.3,4,10.8,80.6,1,No,No,Semipresencial,5,Desaprobado
+450,EST-1450,Sistemas,Semestre 6,29,Masculino,Trujillo,CEBA,2.8,0,15.1,71.4,0,No,Sí,Presencial,1,Aprobado
+451,EST-1451,Derecho,Semestre 9,19,Masculino,Chiclayo,Colegio Privado,1.7,0,19.8,86.9,2,No,Sí,Semipresencial,5,Aprobado
+452,EST-1452,Sistemas,Semestre 9,20,Femenino,Lima,Colegio Nacional,4.3,8,9.9,92.6,1,No,No,Presencial,5,Desaprobado
+453,EST-1453,Psicología,Semestre 9,25,Femenino,Chiclayo,Colegio Nacional,5.6,0,9.6,57.9,0,Sí,Sí,Semipresencial,5,Desaprobado
+454,EST-1454,Psicología,Semestre 10,23,Femenino,Trujillo,Colegio Nacional,5.9,0,14.1,99.4,0,No,Sí,Semipresencial,5,Aprobado
+455,EST-1455,Psicología,Semestre 9,19,Masculino,Lima,CEBA,6.4,0,16.8,93.8,2,Sí,Sí,Presencial,5,Aprobado
+456,EST-1456,Psicología,Semestre 9,28,Femenino,Chiclayo,Colegio Nacional,2.1,0,13.1,66.2,2,No,Sí,Virtual,1,Aprobado
+457,EST-1457,Ingeniería Industrial,Semestre 2,23,Femenino,Arequipa,CEBA,5.0,4,14.3,76.3,0,No,Sí,Virtual,3,Aprobado
+458,EST-1458,Psicología,Semestre 5,18,Femenino,Lima,CEBA,2.3,0,11.2,73.1,0,No,Sí,Virtual,3,Aprobado
+459,EST-1459,Derecho,Semestre 1,17,Femenino,Trujillo,Colegio Nacional,7.9,0,15.8,62.6,2,Sí,Sí,Semipresencial,3,Aprobado
+460,EST-1460,Contabilidad,Semestre 10,30,Masculino,Trujillo,Colegio Nacional,1.5,0,14.4,63.5,2,No,Sí,Semipresencial,5,Aprobado
+461,EST-1461,Derecho,Semestre 3,22,Masculino,Piura,Colegio Nacional,5.0,4,12.1,63.0,0,No,Sí,Virtual,5,Aprobado
+462,EST-1462,Ingeniería Industrial,Semestre 5,22,Masculino,Piura,Colegio Privado,5.8,8,8.5,78.3,0,No,Sí,Virtual,5,Desaprobado
+463,EST-1463,Sistemas,Semestre 9,23,Femenino,Lima,Colegio Privado,6.5,0,13.1,66.1,0,No,No,Presencial,2,Aprobado
+464,EST-1464,Sistemas,Semestre 8,30,Femenino,Piura,CEBA,7.4,8,12.7,59.4,2,Sí,Sí,Presencial,5,Aprobado
+465,EST-1465,Contabilidad,Semestre 5,19,Masculino,Cusco,Colegio Nacional,4.1,0,15.4,74.2,1,No,Sí,Virtual,4,Aprobado
+466,EST-1466,Psicología,Semestre 9,26,Masculino,Trujillo,CEBA,3.7,4,19.2,99.7,0,Sí,Sí,Semipresencial,2,Aprobado
+467,EST-1467,Derecho,Semestre 10,19,Masculino,Chiclayo,Colegio Privado,5.5,0,13.3,57.1,0,No,Sí,Semipresencial,3,Aprobado
+468,EST-1468,Derecho,Semestre 9,30,Masculino,Arequipa,CEBA,2.2,0,10.4,85.7,0,No,Sí,Virtual,4,Desaprobado
+469,EST-1469,Medicina,Semestre 2,20,Masculino,Chiclayo,Colegio Privado,4.5,8,13.2,96.5,0,Sí,Sí,Presencial,1,Aprobado
+470,EST-1470,Sistemas,Semestre 7,20,Femenino,Arequipa,CEBA,3.6,4,13.2,57.0,0,No,Sí,Semipresencial,4,Aprobado
+471,EST-1471,Psicología,Semestre 5,28,Masculino,Chiclayo,Colegio Privado,1.1,4,10.1,63.5,1,No,Sí,Presencial,4,Desaprobado
+472,EST-1472,Ingeniería Industrial,Semestre 4,27,Femenino,Arequipa,CEBA,1.8,0,16.9,95.6,1,Sí,Sí,Virtual,5,Aprobado
+473,EST-1473,Contabilidad,Semestre 7,25,Masculino,Piura,Colegio Nacional,3.0,8,13.2,72.8,0,Sí,No,Virtual,2,Aprobado
+474,EST-1474,Ingeniería Industrial,Semestre 8,18,Femenino,Piura,Colegio Privado,2.6,0,17.7,92.5,0,Sí,Sí,Virtual,2,Aprobado
+475,EST-1475,Psicología,Semestre 3,26,Femenino,Trujillo,Colegio Nacional,6.4,8,13.7,64.5,0,Sí,Sí,Virtual,2,Aprobado
+476,EST-1476,Administración,Semestre 8,27,Masculino,Trujillo,CEBA,1.4,4,11.9,61.9,0,Sí,Sí,Semipresencial,2,Aprobado
+477,EST-1477,Ingeniería Industrial,Semestre 8,30,Masculino,Cusco,CEBA,4.1,0,11.8,62.2,2,No,Sí,Semipresencial,1,Aprobado
+478,EST-1478,Derecho,Semestre 1,28,Femenino,Lima,CEBA,2.2,0,12.3,71.7,0,Sí,Sí,Presencial,1,Aprobado
+479,EST-1479,Sistemas,Semestre 7,26,Femenino,Cusco,CEBA,1.8,0,13.6,79.6,0,No,No,Presencial,3,Aprobado
+480,EST-1480,Derecho,Semestre 8,21,Masculino,Trujillo,CEBA,3.4,4,12.8,76.6,0,No,Sí,Semipresencial,2,Aprobado
+481,EST-1481,Psicología,Semestre 3,21,Masculino,Cusco,Colegio Nacional,7.2,0,13.3,68.5,0,No,No,Semipresencial,5,Aprobado
+482,EST-1482,Administración,Semestre 6,23,Femenino,Trujillo,Colegio Privado,3.9,4,10.8,75.7,1,No,No,Semipresencial,4,Desaprobado
+483,EST-1483,Administración,Semestre 7,28,Femenino,Trujillo,CEBA,4.7,0,13.8,63.8,2,No,No,Virtual,5,Aprobado
+484,EST-1484,Psicología,Semestre 4,19,Masculino,Arequipa,Colegio Privado,4.3,0,15.1,79.4,1,No,No,Semipresencial,1,Aprobado
+485,EST-1485,Medicina,Semestre 3,23,Masculino,Chiclayo,Colegio Privado,7.6,4,14.6,86.2,1,No,Sí,Semipresencial,5,Aprobado
+486,EST-1486,Administración,Semestre 4,23,Masculino,Chiclayo,Colegio Nacional,3.2,0,15.9,94.1,0,No,Sí,Presencial,5,Aprobado
+487,EST-1487,Ingeniería Industrial,Semestre 2,17,Femenino,Lima,Colegio Privado,7.4,0,15.0,59.0,0,No,Sí,Semipresencial,2,Aprobado
+488,EST-1488,Derecho,Semestre 6,30,Masculino,Arequipa,Colegio Nacional,4.1,0,11.9,86.7,0,No,Sí,Virtual,5,Aprobado
+489,EST-1489,Derecho,Semestre 2,26,Masculino,Lima,Colegio Nacional,3.9,8,10.8,99.2,0,Sí,Sí,Virtual,4,Desaprobado
+490,EST-1490,Psicología,Semestre 8,24,Masculino,Cusco,CEBA,2.2,0,12.6,81.4,0,No,Sí,Semipresencial,4,Aprobado
+491,EST-1491,Contabilidad,Semestre 6,18,Femenino,Trujillo,CEBA,7.2,0,14.7,68.5,1,No,Sí,Presencial,2,Aprobado
+492,EST-1492,Derecho,Semestre 6,29,Masculino,Piura,Colegio Privado,4.5,8,14.1,95.1,1,No,Sí,Semipresencial,3,Aprobado
+493,EST-1493,Psicología,Semestre 1,22,Femenino,Chiclayo,Colegio Nacional,7.3,0,11.2,66.8,1,No,Sí,Virtual,3,Aprobado
+494,EST-1494,Ingeniería Industrial,Semestre 9,19,Masculino,Cusco,Colegio Privado,7.1,0,10.4,96.7,0,Sí,Sí,Virtual,4,Desaprobado
+495,EST-1495,Medicina,Semestre 1,27,Femenino,Chiclayo,Colegio Privado,2.9,4,11.2,93.4,1,No,Sí,Semipresencial,2,Aprobado
+496,EST-1496,Psicología,Semestre 4,21,Masculino,Lima,Colegio Nacional,2.9,4,17.4,96.3,0,No,Sí,Presencial,1,Aprobado
+497,EST-1497,Contabilidad,Semestre 3,18,Masculino,Arequipa,CEBA,2.1,0,14.9,93.9,0,Sí,Sí,Semipresencial,5,Aprobado
+498,EST-1498,Medicina,Semestre 8,30,Masculino,Lima,CEBA,3.3,0,9.4,82.6,0,No,Sí,Presencial,1,Desaprobado
+499,EST-1499,Psicología,Semestre 1,29,Femenino,Piura,CEBA,5.8,0,14.5,69.4,2,No,No,Presencial,2,Aprobado
+500,EST-1500,Contabilidad,Semestre 8,28,Masculino,Trujillo,Colegio Nacional,5.7,0,13.8,74.9,2,Sí,Sí,Semipresencial,2,Aprobado
+501,EST-1501,Administración,Semestre 10,28,Femenino,Piura,Colegio Privado,1.9,0,15.3,89.0,0,No,No,Semipresencial,5,Aprobado
+502,EST-1502,Administración,Semestre 5,23,Masculino,Lima,Colegio Nacional,2.8,0,18.0,88.1,2,Sí,Sí,Presencial,3,Aprobado
+503,EST-1503,Contabilidad,Semestre 8,28,Femenino,Chiclayo,CEBA,1.4,4,17.2,87.2,0,Sí,Sí,Semipresencial,5,Aprobado
+504,EST-1504,Derecho,Semestre 2,21,Femenino,Trujillo,CEBA,6.1,0,15.5,75.3,1,No,No,Semipresencial,3,Aprobado
+505,EST-1505,Administración,Semestre 4,26,Masculino,Arequipa,CEBA,2.2,0,9.2,69.6,1,No,No,Virtual,4,Desaprobado
+506,EST-1506,Ingeniería Industrial,Semestre 7,30,Femenino,Chiclayo,Colegio Nacional,2.0,0,16.3,72.2,0,No,Sí,Presencial,1,Aprobado
+507,EST-1507,Administración,Semestre 10,20,Femenino,Arequipa,Colegio Nacional,1.7,4,11.5,63.9,1,No,Sí,Virtual,3,Aprobado
+508,EST-1508,Medicina,Semestre 10,24,Femenino,Chiclayo,Colegio Privado,4.0,0,13.8,76.9,0,No,Sí,Semipresencial,1,Aprobado
+509,EST-1509,Administración,Semestre 5,20,Femenino,Piura,Colegio Nacional,4.6,4,14.4,55.6,0,No,Sí,Semipresencial,3,Aprobado
+510,EST-1510,Derecho,Semestre 3,21,Masculino,Cusco,Colegio Privado,3.4,0,11.1,91.3,0,No,No,Virtual,1,Aprobado
+511,EST-1511,Administración,Semestre 4,22,Masculino,Trujillo,CEBA,5.8,0,9.9,76.4,0,No,Sí,Semipresencial,2,Desaprobado
+512,EST-1512,Medicina,Semestre 4,26,Masculino,Cusco,Colegio Nacional,5.3,0,9.5,77.0,1,Sí,Sí,Semipresencial,5,Desaprobado
+513,EST-1513,Ingeniería Industrial,Semestre 6,25,Femenino,Chiclayo,Colegio Nacional,4.4,8,18.4,87.8,0,No,No,Virtual,2,Aprobado
+514,EST-1514,Psicología,Semestre 1,20,Femenino,Cusco,Colegio Privado,2.6,0,9.9,69.7,2,No,Sí,Semipresencial,3,Desaprobado
+515,EST-1515,Administración,Semestre 9,30,Femenino,Cusco,CEBA,6.7,0,16.8,60.4,0,No,Sí,Presencial,2,Aprobado
+516,EST-1516,Contabilidad,Semestre 5,20,Masculino,Cusco,CEBA,2.0,0,12.6,56.3,1,Sí,Sí,Virtual,4,Aprobado
+517,EST-1517,Administración,Semestre 9,26,Masculino,Trujillo,Colegio Nacional,4.1,0,15.1,67.4,2,No,Sí,Presencial,2,Aprobado
+518,EST-1518,Sistemas,Semestre 1,22,Femenino,Arequipa,Colegio Privado,4.9,0,14.8,61.4,1,Sí,No,Semipresencial,3,Aprobado
+519,EST-1519,Medicina,Semestre 1,21,Masculino,Arequipa,Colegio Nacional,3.3,8,16.4,87.5,0,No,Sí,Semipresencial,1,Aprobado
+520,EST-1520,Medicina,Semestre 3,20,Masculino,Cusco,Colegio Privado,1.6,0,14.2,98.8,0,Sí,No,Semipresencial,3,Aprobado
+521,EST-1521,Derecho,Semestre 1,23,Femenino,Arequipa,Colegio Nacional,5.5,4,12.4,59.0,0,No,Sí,Presencial,1,Aprobado
+522,EST-1522,Ingeniería Industrial,Semestre 9,17,Masculino,Arequipa,Colegio Nacional,5.5,0,10.5,86.4,1,Sí,Sí,Semipresencial,2,Desaprobado
+523,EST-1523,Contabilidad,Semestre 6,23,Masculino,Arequipa,Colegio Nacional,6.3,4,17.7,77.2,1,Sí,Sí,Semipresencial,2,Aprobado
+524,EST-1524,Ingeniería Industrial,Semestre 8,22,Masculino,Piura,Colegio Nacional,5.9,8,14.0,94.7,2,No,No,Semipresencial,2,Aprobado
+525,EST-1525,Contabilidad,Semestre 10,21,Femenino,Cusco,Colegio Nacional,4.9,8,9.9,88.9,0,No,Sí,Semipresencial,3,Desaprobado
+526,EST-1526,Psicología,Semestre 5,17,Masculino,Lima,Colegio Privado,4.1,0,16.6,98.5,2,No,Sí,Presencial,2,Aprobado
+527,EST-1527,Administración,Semestre 4,29,Masculino,Piura,Colegio Privado,5.0,0,15.4,94.9,0,No,No,Presencial,1,Aprobado
+528,EST-1528,Ingeniería Industrial,Semestre 9,21,Femenino,Cusco,CEBA,1.1,0,10.3,93.7,0,No,No,Presencial,3,Desaprobado
+529,EST-1529,Psicología,Semestre 8,25,Masculino,Trujillo,Colegio Privado,5.2,0,14.6,55.0,0,Sí,Sí,Virtual,3,Aprobado
+530,EST-1530,Administración,Semestre 10,18,Femenino,Cusco,CEBA,1.4,0,14.1,64.7,0,No,Sí,Presencial,1,Aprobado
+531,EST-1531,Sistemas,Semestre 5,17,Masculino,Lima,Colegio Nacional,7.3,0,12.9,96.9,0,Sí,Sí,Presencial,4,Aprobado
+532,EST-1532,Psicología,Semestre 4,30,Masculino,Lima,Colegio Privado,7.2,8,15.3,67.3,0,No,Sí,Semipresencial,2,Aprobado
+533,EST-1533,Ingeniería Industrial,Semestre 7,17,Femenino,Chiclayo,Colegio Privado,4.5,0,14.7,98.8,2,Sí,Sí,Presencial,3,Aprobado
+534,EST-1534,Ingeniería Industrial,Semestre 5,27,Femenino,Piura,CEBA,2.9,0,11.2,65.6,1,Sí,Sí,Virtual,5,Aprobado
+535,EST-1535,Medicina,Semestre 4,30,Masculino,Trujillo,CEBA,6.2,0,11.3,75.5,1,No,Sí,Semipresencial,3,Aprobado
+536,EST-1536,Psicología,Semestre 6,19,Femenino,Trujillo,Colegio Privado,5.1,0,16.0,71.7,0,No,Sí,Presencial,4,Aprobado
+537,EST-1537,Contabilidad,Semestre 10,19,Masculino,Piura,Colegio Privado,3.3,0,11.7,88.9,0,Sí,Sí,Semipresencial,5,Aprobado
+538,EST-1538,Sistemas,Semestre 3,29,Masculino,Piura,Colegio Nacional,5.0,0,15.7,92.1,1,Sí,No,Semipresencial,1,Aprobado
+539,EST-1539,Contabilidad,Semestre 1,25,Femenino,Piura,CEBA,5.7,0,13.3,90.4,1,Sí,Sí,Virtual,3,Aprobado
+540,EST-1540,Derecho,Semestre 4,22,Masculino,Cusco,Colegio Nacional,6.2,0,9.7,65.2,1,No,Sí,Presencial,1,Desaprobado
+541,EST-1541,Administración,Semestre 5,29,Masculino,Arequipa,Colegio Nacional,3.8,0,12.4,91.7,0,Sí,Sí,Semipresencial,3,Aprobado
+542,EST-1542,Ingeniería Industrial,Semestre 2,21,Femenino,Trujillo,Colegio Privado,4.2,0,13.2,74.0,0,No,Sí,Virtual,5,Aprobado
+543,EST-1543,Contabilidad,Semestre 4,23,Masculino,Trujillo,CEBA,5.3,4,11.3,85.6,0,No,Sí,Virtual,3,Aprobado
+544,EST-1544,Sistemas,Semestre 7,25,Femenino,Lima,Colegio Privado,6.4,4,11.0,86.0,2,No,No,Presencial,1,Aprobado
+545,EST-1545,Contabilidad,Semestre 8,25,Femenino,Lima,Colegio Privado,1.6,0,12.9,96.5,1,No,Sí,Virtual,2,Aprobado
+546,EST-1546,Sistemas,Semestre 9,28,Masculino,Piura,Colegio Privado,7.0,0,9.6,82.6,0,Sí,Sí,Presencial,5,Desaprobado
+547,EST-1547,Administración,Semestre 9,24,Femenino,Arequipa,Colegio Privado,2.9,8,9.2,84.4,0,No,Sí,Virtual,5,Desaprobado
+548,EST-1548,Ingeniería Industrial,Semestre 3,21,Femenino,Arequipa,Colegio Nacional,5.2,4,17.2,59.9,0,Sí,Sí,Virtual,4,Aprobado
+549,EST-1549,Sistemas,Semestre 3,23,Masculino,Arequipa,Colegio Nacional,1.3,0,14.3,81.3,1,No,No,Presencial,1,Aprobado
+550,EST-1550,Derecho,Semestre 10,17,Masculino,Cusco,Colegio Privado,4.1,0,18.4,71.5,1,Sí,Sí,Presencial,5,Aprobado
+551,EST-1551,Psicología,Semestre 5,25,Masculino,Arequipa,Colegio Nacional,5.9,0,15.3,97.7,0,No,No,Presencial,5,Aprobado
+552,EST-1552,Ingeniería Industrial,Semestre 3,26,Masculino,Chiclayo,Colegio Nacional,2.3,0,14.3,75.1,2,No,Sí,Semipresencial,4,Aprobado
+553,EST-1553,Ingeniería Industrial,Semestre 7,25,Masculino,Lima,CEBA,1.3,0,14.3,86.6,0,No,Sí,Semipresencial,5,Aprobado
+554,EST-1554,Derecho,Semestre 5,25,Femenino,Cusco,Colegio Privado,1.1,0,14.6,69.4,0,No,Sí,Presencial,2,Aprobado
+555,EST-1555,Administración,Semestre 2,23,Masculino,Piura,Colegio Nacional,4.9,8,14.1,85.0,2,No,Sí,Presencial,4,Aprobado
+556,EST-1556,Sistemas,Semestre 7,27,Femenino,Cusco,Colegio Nacional,3.5,0,12.8,92.3,1,Sí,No,Presencial,1,Aprobado
+557,EST-1557,Psicología,Semestre 6,24,Femenino,Cusco,Colegio Nacional,5.2,0,13.5,82.7,2,No,Sí,Virtual,2,Aprobado
+558,EST-1558,Ingeniería Industrial,Semestre 10,23,Femenino,Trujillo,Colegio Privado,1.5,0,12.2,86.7,0,Sí,Sí,Semipresencial,3,Aprobado
+559,EST-1559,Contabilidad,Semestre 6,30,Femenino,Lima,CEBA,4.7,0,17.8,76.1,1,No,Sí,Virtual,4,Aprobado
+560,EST-1560,Derecho,Semestre 6,25,Masculino,Trujillo,Colegio Privado,5.3,0,11.1,66.3,0,No,Sí,Presencial,5,Aprobado
+561,EST-1561,Administración,Semestre 10,22,Masculino,Chiclayo,Colegio Privado,7.8,0,14.9,73.5,0,No,Sí,Presencial,5,Aprobado
+562,EST-1562,Medicina,Semestre 6,25,Masculino,Arequipa,CEBA,4.9,0,10.8,90.9,2,No,Sí,Semipresencial,3,Desaprobado
+563,EST-1563,Administración,Semestre 6,27,Femenino,Piura,Colegio Nacional,6.7,0,13.6,67.2,2,No,Sí,Virtual,2,Aprobado
+564,EST-1564,Psicología,Semestre 2,30,Femenino,Piura,CEBA,4.9,4,16.4,55.1,0,No,No,Virtual,4,Aprobado
+565,EST-1565,Contabilidad,Semestre 4,17,Masculino,Arequipa,Colegio Nacional,7.9,0,11.5,59.9,1,No,Sí,Virtual,1,Aprobado
+566,EST-1566,Ingeniería Industrial,Semestre 1,30,Masculino,Lima,CEBA,1.5,0,11.4,79.7,0,No,Sí,Semipresencial,4,Aprobado
+567,EST-1567,Ingeniería Industrial,Semestre 1,18,Femenino,Arequipa,Colegio Nacional,3.4,0,12.1,74.3,0,No,Sí,Presencial,5,Aprobado
+568,EST-1568,Derecho,Semestre 9,22,Masculino,Piura,CEBA,6.3,0,12.1,91.3,1,No,Sí,Semipresencial,2,Aprobado
+569,EST-1569,Sistemas,Semestre 5,24,Masculino,Lima,Colegio Nacional,1.9,0,14.5,75.7,0,No,Sí,Semipresencial,3,Aprobado
+570,EST-1570,Psicología,Semestre 5,26,Femenino,Cusco,Colegio Nacional,7.0,4,12.0,75.1,0,Sí,Sí,Semipresencial,4,Aprobado
+571,EST-1571,Sistemas,Semestre 7,26,Masculino,Cusco,CEBA,6.3,0,11.6,94.7,1,No,Sí,Semipresencial,3,Aprobado
+572,EST-1572,Sistemas,Semestre 7,24,Masculino,Arequipa,Colegio Privado,5.2,0,13.0,61.5,0,No,Sí,Virtual,4,Aprobado
+573,EST-1573,Contabilidad,Semestre 7,20,Masculino,Cusco,CEBA,6.0,0,9.8,98.2,2,No,Sí,Virtual,4,Desaprobado
+574,EST-1574,Psicología,Semestre 6,17,Femenino,Arequipa,Colegio Privado,4.4,0,17.0,87.6,1,Sí,No,Virtual,3,Aprobado
+575,EST-1575,Psicología,Semestre 5,19,Masculino,Arequipa,Colegio Nacional,2.2,0,15.7,82.0,0,Sí,No,Semipresencial,3,Aprobado
+576,EST-1576,Ingeniería Industrial,Semestre 3,26,Femenino,Arequipa,Colegio Privado,5.9,0,10.6,66.3,2,No,No,Virtual,2,Desaprobado
+577,EST-1577,Administración,Semestre 3,23,Femenino,Cusco,Colegio Nacional,3.2,8,18.1,82.9,2,No,Sí,Presencial,5,Aprobado
+578,EST-1578,Sistemas,Semestre 1,20,Masculino,Cusco,CEBA,5.2,0,15.6,58.0,0,No,Sí,Virtual,5,Aprobado
+579,EST-1579,Administración,Semestre 3,25,Masculino,Arequipa,Colegio Nacional,7.5,0,14.0,62.7,0,Sí,Sí,Virtual,4,Aprobado
+580,EST-1580,Sistemas,Semestre 3,19,Femenino,Arequipa,CEBA,2.7,0,11.3,82.4,0,No,No,Presencial,2,Aprobado
+581,EST-1581,Administración,Semestre 4,27,Femenino,Piura,Colegio Privado,5.2,0,15.7,55.0,1,No,No,Semipresencial,5,Aprobado
+582,EST-1582,Contabilidad,Semestre 9,29,Femenino,Arequipa,Colegio Nacional,5.2,4,14.5,88.8,2,No,Sí,Presencial,5,Aprobado
+583,EST-1583,Derecho,Semestre 2,22,Masculino,Lima,Colegio Nacional,6.9,0,11.5,71.9,0,Sí,Sí,Virtual,4,Aprobado
+584,EST-1584,Psicología,Semestre 3,30,Masculino,Arequipa,Colegio Privado,5.1,0,11.9,84.2,0,No,Sí,Virtual,2,Aprobado
+585,EST-1585,Psicología,Semestre 8,24,Femenino,Trujillo,Colegio Nacional,6.0,0,15.6,73.7,0,No,Sí,Virtual,1,Aprobado
+586,EST-1586,Psicología,Semestre 8,27,Masculino,Trujillo,Colegio Privado,7.1,0,11.6,81.9,0,No,Sí,Presencial,4,Aprobado
+587,EST-1587,Derecho,Semestre 5,19,Femenino,Lima,Colegio Privado,1.1,0,16.8,80.3,0,Sí,Sí,Virtual,5,Aprobado
+588,EST-1588,Sistemas,Semestre 6,26,Femenino,Cusco,CEBA,4.2,8,16.0,69.7,0,Sí,Sí,Presencial,4,Aprobado
+589,EST-1589,Medicina,Semestre 9,28,Masculino,Arequipa,Colegio Nacional,5.0,0,14.9,92.1,0,No,Sí,Semipresencial,2,Aprobado
+590,EST-1590,Contabilidad,Semestre 7,23,Masculino,Cusco,Colegio Nacional,2.5,0,13.5,68.6,0,No,No,Virtual,5,Aprobado
+591,EST-1591,Derecho,Semestre 9,21,Femenino,Arequipa,CEBA,7.9,0,14.4,93.6,0,No,Sí,Virtual,2,Aprobado
+592,EST-1592,Ingeniería Industrial,Semestre 2,27,Femenino,Chiclayo,CEBA,4.2,0,13.5,82.8,0,No,Sí,Virtual,5,Aprobado
+593,EST-1593,Administración,Semestre 9,27,Femenino,Trujillo,Colegio Privado,5.8,8,11.5,81.7,0,No,Sí,Semipresencial,4,Aprobado
+594,EST-1594,Psicología,Semestre 5,28,Masculino,Arequipa,Colegio Nacional,7.9,0,13.2,97.8,0,No,Sí,Virtual,2,Aprobado
+595,EST-1595,Ingeniería Industrial,Semestre 3,28,Femenino,Chiclayo,Colegio Nacional,4.8,0,11.3,80.5,0,Sí,Sí,Virtual,2,Aprobado
+596,EST-1596,Psicología,Semestre 1,23,Femenino,Arequipa,Colegio Privado,6.7,0,14.8,73.6,0,No,Sí,Virtual,1,Aprobado
+597,EST-1597,Derecho,Semestre 7,20,Masculino,Lima,Colegio Nacional,3.8,0,12.7,62.4,0,No,No,Semipresencial,1,Aprobado
+598,EST-1598,Administración,Semestre 1,25,Masculino,Lima,Colegio Nacional,4.0,0,16.8,97.0,0,Sí,Sí,Virtual,4,Aprobado
+599,EST-1599,Medicina,Semestre 6,27,Masculino,Lima,CEBA,7.4,0,13.0,62.4,0,No,Sí,Presencial,1,Aprobado
+600,EST-1600,Sistemas,Semestre 4,19,Femenino,Piura,CEBA,7.3,0,12.6,92.1,1,Sí,Sí,Presencial,5,Aprobado
+601,EST-1601,Contabilidad,Semestre 10,19,Masculino,Chiclayo,Colegio Privado,1.5,0,12.0,84.0,2,Sí,No,Presencial,5,Aprobado
+602,EST-1602,Sistemas,Semestre 7,22,Femenino,Arequipa,Colegio Privado,5.7,4,12.3,91.5,0,No,Sí,Semipresencial,4,Aprobado
+603,EST-1603,Administración,Semestre 6,20,Masculino,Chiclayo,Colegio Nacional,4.2,0,14.3,94.4,0,Sí,No,Virtual,2,Aprobado
+604,EST-1604,Medicina,Semestre 6,22,Masculino,Trujillo,Colegio Nacional,5.1,4,13.7,74.6,0,No,Sí,Virtual,4,Aprobado
+605,EST-1605,Contabilidad,Semestre 4,18,Femenino,Arequipa,Colegio Privado,1.3,0,15.9,72.5,1,No,No,Semipresencial,3,Aprobado
+606,EST-1606,Medicina,Semestre 7,22,Femenino,Lima,Colegio Privado,7.7,8,9.7,94.1,0,Sí,Sí,Virtual,3,Desaprobado
+607,EST-1607,Ingeniería Industrial,Semestre 3,19,Femenino,Chiclayo,Colegio Privado,2.7,0,8.5,95.8,0,No,Sí,Semipresencial,1,Desaprobado
+608,EST-1608,Contabilidad,Semestre 6,17,Femenino,Chiclayo,CEBA,1.7,0,9.7,89.7,2,No,Sí,Semipresencial,2,Desaprobado
+609,EST-1609,Contabilidad,Semestre 9,25,Femenino,Piura,Colegio Privado,3.7,8,16.9,82.6,1,Sí,No,Presencial,5,Aprobado
+610,EST-1610,Contabilidad,Semestre 5,17,Masculino,Trujillo,CEBA,3.9,0,13.4,83.2,0,No,No,Presencial,4,Aprobado
+611,EST-1611,Contabilidad,Semestre 8,21,Masculino,Lima,Colegio Nacional,7.2,0,15.0,81.1,1,No,Sí,Virtual,5,Aprobado
+612,EST-1612,Psicología,Semestre 4,17,Femenino,Piura,CEBA,4.0,0,10.1,98.1,0,No,Sí,Presencial,5,Desaprobado
+613,EST-1613,Derecho,Semestre 8,20,Masculino,Lima,CEBA,4.7,8,13.2,65.6,1,No,Sí,Virtual,5,Aprobado
+614,EST-1614,Contabilidad,Semestre 2,27,Femenino,Cusco,Colegio Nacional,2.7,4,14.7,55.9,0,No,Sí,Virtual,3,Aprobado
+615,EST-1615,Medicina,Semestre 4,19,Masculino,Lima,Colegio Nacional,3.5,0,13.7,99.9,2,Sí,Sí,Presencial,2,Aprobado
+616,EST-1616,Administración,Semestre 5,18,Femenino,Lima,Colegio Privado,6.4,0,11.4,70.2,2,No,Sí,Presencial,4,Aprobado
+617,EST-1617,Administración,Semestre 6,23,Masculino,Trujillo,Colegio Nacional,6.6,8,17.3,96.0,2,Sí,Sí,Semipresencial,2,Aprobado
+618,EST-1618,Administración,Semestre 9,24,Femenino,Arequipa,Colegio Nacional,7.9,0,12.1,56.3,1,No,Sí,Presencial,5,Aprobado
+619,EST-1619,Medicina,Semestre 10,24,Femenino,Arequipa,Colegio Nacional,6.4,0,17.6,92.6,1,No,No,Presencial,3,Aprobado
+620,EST-1620,Administración,Semestre 8,17,Femenino,Cusco,Colegio Nacional,5.0,0,12.9,55.8,0,No,No,Presencial,1,Aprobado
+621,EST-1621,Derecho,Semestre 2,25,Masculino,Chiclayo,Colegio Privado,4.9,0,11.1,79.9,2,No,Sí,Presencial,5,Aprobado
+622,EST-1622,Derecho,Semestre 5,30,Femenino,Arequipa,Colegio Privado,4.0,0,11.9,93.6,0,No,Sí,Virtual,3,Aprobado
+623,EST-1623,Ingeniería Industrial,Semestre 7,25,Masculino,Piura,CEBA,3.5,4,12.7,56.0,0,No,Sí,Semipresencial,1,Aprobado
+624,EST-1624,Contabilidad,Semestre 2,18,Masculino,Piura,Colegio Nacional,1.7,0,15.5,66.9,0,No,Sí,Presencial,2,Aprobado
+625,EST-1625,Contabilidad,Semestre 1,21,Femenino,Lima,Colegio Privado,6.9,8,13.7,58.6,2,No,Sí,Virtual,1,Aprobado
+626,EST-1626,Medicina,Semestre 2,22,Masculino,Cusco,Colegio Privado,2.9,0,8.0,61.2,0,Sí,Sí,Virtual,4,Desaprobado
+627,EST-1627,Ingeniería Industrial,Semestre 9,21,Masculino,Chiclayo,CEBA,2.1,8,15.0,70.0,0,Sí,Sí,Presencial,4,Aprobado
+628,EST-1628,Medicina,Semestre 3,30,Masculino,Cusco,CEBA,7.0,8,12.3,65.7,1,Sí,Sí,Presencial,5,Aprobado
+629,EST-1629,Psicología,Semestre 1,20,Masculino,Piura,Colegio Nacional,5.3,4,14.6,70.5,1,No,Sí,Semipresencial,3,Aprobado
+630,EST-1630,Contabilidad,Semestre 7,27,Masculino,Chiclayo,CEBA,5.2,0,16.4,99.0,1,No,Sí,Presencial,2,Aprobado
+631,EST-1631,Administración,Semestre 4,28,Masculino,Chiclayo,Colegio Nacional,1.3,0,13.4,85.8,0,No,Sí,Semipresencial,1,Aprobado
+632,EST-1632,Sistemas,Semestre 2,28,Femenino,Trujillo,Colegio Privado,1.1,0,9.4,70.4,1,No,Sí,Virtual,1,Desaprobado
+633,EST-1633,Medicina,Semestre 9,21,Femenino,Cusco,Colegio Nacional,4.1,0,14.4,72.5,0,No,No,Virtual,4,Aprobado
+634,EST-1634,Psicología,Semestre 1,24,Masculino,Trujillo,Colegio Nacional,2.1,0,12.4,88.7,2,No,Sí,Virtual,4,Aprobado
+635,EST-1635,Administración,Semestre 5,23,Masculino,Chiclayo,Colegio Privado,6.4,4,14.2,81.4,0,No,Sí,Virtual,4,Aprobado
+636,EST-1636,Contabilidad,Semestre 7,19,Femenino,Arequipa,CEBA,4.4,0,10.5,74.7,0,Sí,Sí,Semipresencial,4,Desaprobado
+637,EST-1637,Ingeniería Industrial,Semestre 3,21,Masculino,Piura,Colegio Nacional,6.0,8,13.5,93.8,2,No,No,Presencial,1,Aprobado
+638,EST-1638,Contabilidad,Semestre 5,29,Masculino,Arequipa,Colegio Nacional,2.7,8,14.6,93.5,2,No,No,Virtual,5,Aprobado
+639,EST-1639,Psicología,Semestre 9,26,Masculino,Chiclayo,Colegio Privado,3.4,4,13.9,68.8,1,No,Sí,Semipresencial,5,Aprobado
+640,EST-1640,Derecho,Semestre 10,26,Femenino,Trujillo,Colegio Privado,3.5,4,14.6,76.2,0,No,Sí,Presencial,1,Aprobado
+641,EST-1641,Contabilidad,Semestre 9,24,Masculino,Cusco,Colegio Privado,2.6,8,14.5,80.4,0,No,No,Semipresencial,1,Aprobado
+642,EST-1642,Ingeniería Industrial,Semestre 2,27,Femenino,Lima,Colegio Nacional,7.9,8,13.6,74.9,0,No,Sí,Virtual,2,Aprobado
+643,EST-1643,Derecho,Semestre 1,23,Masculino,Lima,Colegio Privado,1.8,0,10.2,95.2,0,No,Sí,Semipresencial,5,Desaprobado
+644,EST-1644,Medicina,Semestre 9,27,Masculino,Cusco,Colegio Privado,7.6,0,9.4,57.0,0,No,Sí,Presencial,4,Desaprobado
+645,EST-1645,Derecho,Semestre 2,26,Masculino,Chiclayo,CEBA,2.6,8,13.0,70.7,0,No,Sí,Presencial,1,Aprobado
+646,EST-1646,Administración,Semestre 5,19,Masculino,Arequipa,Colegio Privado,6.8,0,16.1,65.5,0,No,Sí,Virtual,2,Aprobado
+647,EST-1647,Medicina,Semestre 1,24,Masculino,Arequipa,Colegio Privado,2.6,0,17.4,87.6,0,No,No,Virtual,2,Aprobado
+648,EST-1648,Administración,Semestre 1,22,Masculino,Lima,Colegio Nacional,1.2,0,14.3,85.8,1,Sí,Sí,Virtual,2,Aprobado
+649,EST-1649,Psicología,Semestre 2,20,Masculino,Cusco,Colegio Privado,5.9,0,13.2,80.0,2,No,No,Presencial,2,Aprobado
+650,EST-1650,Sistemas,Semestre 10,29,Femenino,Cusco,CEBA,4.1,0,16.5,66.7,0,Sí,Sí,Virtual,4,Aprobado
+651,EST-1651,Sistemas,Semestre 2,26,Masculino,Lima,CEBA,1.8,0,15.0,86.5,0,No,No,Presencial,5,Aprobado
+652,EST-1652,Administración,Semestre 9,29,Masculino,Trujillo,CEBA,1.9,0,12.4,77.9,2,Sí,Sí,Semipresencial,5,Aprobado
+653,EST-1653,Contabilidad,Semestre 2,21,Masculino,Piura,Colegio Privado,3.3,0,13.9,77.1,0,No,Sí,Presencial,1,Aprobado
+654,EST-1654,Medicina,Semestre 7,27,Masculino,Lima,CEBA,4.8,0,12.8,75.7,0,No,Sí,Semipresencial,1,Aprobado
+655,EST-1655,Sistemas,Semestre 1,29,Femenino,Lima,Colegio Privado,6.1,0,11.6,91.4,2,Sí,Sí,Semipresencial,2,Aprobado
+656,EST-1656,Ingeniería Industrial,Semestre 6,29,Masculino,Piura,CEBA,5.4,8,17.3,56.2,0,No,Sí,Virtual,4,Aprobado
+657,EST-1657,Contabilidad,Semestre 5,19,Masculino,Arequipa,Colegio Nacional,1.6,0,14.8,80.9,1,No,No,Virtual,5,Aprobado
+658,EST-1658,Derecho,Semestre 9,29,Masculino,Piura,Colegio Nacional,1.3,4,10.4,76.1,2,No,No,Presencial,1,Desaprobado
+659,EST-1659,Administración,Semestre 5,23,Masculino,Arequipa,Colegio Privado,3.4,0,16.9,67.4,0,No,No,Presencial,5,Aprobado
+660,EST-1660,Derecho,Semestre 5,20,Femenino,Chiclayo,Colegio Nacional,7.9,0,15.6,84.8,0,No,Sí,Semipresencial,5,Aprobado
+661,EST-1661,Medicina,Semestre 1,24,Masculino,Arequipa,Colegio Nacional,1.4,0,13.7,82.6,1,No,Sí,Presencial,5,Aprobado
+662,EST-1662,Sistemas,Semestre 5,17,Femenino,Chiclayo,Colegio Nacional,7.5,0,16.9,93.9,0,Sí,Sí,Semipresencial,3,Aprobado
+663,EST-1663,Psicología,Semestre 8,20,Masculino,Arequipa,CEBA,4.6,4,13.2,84.1,1,No,Sí,Virtual,2,Aprobado
+664,EST-1664,Medicina,Semestre 10,21,Masculino,Arequipa,Colegio Privado,6.1,8,11.9,80.7,0,No,Sí,Semipresencial,2,Aprobado
+665,EST-1665,Contabilidad,Semestre 3,28,Femenino,Trujillo,CEBA,6.1,8,12.4,98.2,0,Sí,No,Virtual,1,Aprobado
+666,EST-1666,Contabilidad,Semestre 3,29,Femenino,Trujillo,CEBA,3.6,0,14.0,94.0,0,No,No,Semipresencial,2,Aprobado
+667,EST-1667,Contabilidad,Semestre 3,20,Masculino,Trujillo,Colegio Nacional,7.7,0,12.1,68.8,0,No,Sí,Semipresencial,2,Aprobado
+668,EST-1668,Derecho,Semestre 9,19,Masculino,Trujillo,CEBA,6.8,0,11.0,67.4,0,No,Sí,Semipresencial,3,Aprobado
+669,EST-1669,Sistemas,Semestre 1,21,Femenino,Chiclayo,Colegio Nacional,2.7,0,14.6,71.0,2,No,Sí,Presencial,1,Aprobado
+670,EST-1670,Ingeniería Industrial,Semestre 2,18,Masculino,Arequipa,CEBA,6.0,0,17.6,75.5,1,Sí,Sí,Presencial,5,Aprobado
+671,EST-1671,Psicología,Semestre 4,20,Femenino,Trujillo,Colegio Privado,1.9,0,14.2,73.3,0,Sí,Sí,Presencial,5,Aprobado
+672,EST-1672,Derecho,Semestre 8,30,Masculino,Lima,Colegio Nacional,3.9,8,13.5,87.4,2,Sí,Sí,Semipresencial,2,Aprobado
+673,EST-1673,Contabilidad,Semestre 2,29,Femenino,Trujillo,CEBA,3.9,8,15.8,96.6,0,No,Sí,Virtual,4,Aprobado
+674,EST-1674,Ingeniería Industrial,Semestre 10,28,Femenino,Arequipa,Colegio Nacional,7.4,0,15.9,94.7,0,No,Sí,Presencial,5,Aprobado
+675,EST-1675,Derecho,Semestre 5,18,Femenino,Piura,Colegio Privado,6.7,0,16.0,80.9,0,No,Sí,Virtual,2,Aprobado
+676,EST-1676,Derecho,Semestre 1,19,Masculino,Lima,Colegio Nacional,6.3,0,10.9,73.3,0,No,Sí,Virtual,5,Desaprobado
+677,EST-1677,Contabilidad,Semestre 5,22,Femenino,Chiclayo,Colegio Nacional,3.9,0,13.5,88.6,0,No,No,Virtual,1,Aprobado
+678,EST-1678,Psicología,Semestre 4,23,Masculino,Lima,Colegio Nacional,4.0,0,14.2,78.4,0,Sí,Sí,Presencial,4,Aprobado
+679,EST-1679,Administración,Semestre 9,22,Masculino,Lima,Colegio Nacional,3.7,8,17.8,56.2,0,No,Sí,Presencial,3,Aprobado
+680,EST-1680,Contabilidad,Semestre 5,22,Femenino,Cusco,CEBA,1.4,4,16.2,77.9,0,No,Sí,Semipresencial,4,Aprobado
+681,EST-1681,Derecho,Semestre 3,20,Femenino,Trujillo,Colegio Nacional,7.9,0,11.9,60.2,0,Sí,No,Virtual,2,Aprobado
+682,EST-1682,Medicina,Semestre 9,25,Femenino,Cusco,CEBA,2.0,0,19.7,64.5,0,Sí,Sí,Semipresencial,1,Aprobado
+683,EST-1683,Derecho,Semestre 1,30,Femenino,Trujillo,CEBA,1.3,0,16.8,57.9,0,No,Sí,Presencial,1,Aprobado
+684,EST-1684,Sistemas,Semestre 7,26,Femenino,Lima,CEBA,5.9,8,13.4,97.4,1,No,Sí,Virtual,5,Aprobado
+685,EST-1685,Derecho,Semestre 3,29,Femenino,Piura,CEBA,3.6,4,11.4,61.6,2,Sí,Sí,Presencial,1,Aprobado
+686,EST-1686,Administración,Semestre 3,18,Femenino,Piura,CEBA,2.3,0,11.0,90.1,0,No,Sí,Presencial,4,Aprobado
+687,EST-1687,Derecho,Semestre 7,28,Masculino,Trujillo,CEBA,1.2,8,11.0,60.3,1,Sí,No,Semipresencial,2,Aprobado
+688,EST-1688,Derecho,Semestre 4,26,Masculino,Trujillo,Colegio Privado,2.5,8,13.9,95.9,0,No,Sí,Semipresencial,3,Aprobado
+689,EST-1689,Administración,Semestre 2,28,Masculino,Cusco,CEBA,5.0,4,11.8,93.2,0,No,Sí,Virtual,5,Aprobado
+690,EST-1690,Sistemas,Semestre 2,25,Femenino,Cusco,Colegio Nacional,3.7,4,16.2,70.5,0,No,Sí,Semipresencial,5,Aprobado
+691,EST-1691,Sistemas,Semestre 3,20,Masculino,Arequipa,CEBA,6.7,0,7.2,88.8,0,No,Sí,Virtual,4,Desaprobado
+692,EST-1692,Contabilidad,Semestre 9,27,Masculino,Chiclayo,CEBA,7.3,0,10.5,92.5,0,No,Sí,Virtual,1,Desaprobado
+693,EST-1693,Psicología,Semestre 10,23,Femenino,Lima,Colegio Nacional,1.4,0,18.7,72.4,0,Sí,Sí,Presencial,2,Aprobado
+694,EST-1694,Derecho,Semestre 7,17,Femenino,Cusco,Colegio Nacional,5.3,0,18.2,67.6,0,Sí,Sí,Semipresencial,1,Aprobado
+695,EST-1695,Administración,Semestre 9,30,Masculino,Cusco,Colegio Privado,5.1,4,11.3,57.3,0,No,Sí,Virtual,3,Aprobado
+696,EST-1696,Contabilidad,Semestre 10,23,Masculino,Trujillo,Colegio Nacional,2.1,4,10.8,94.8,1,No,Sí,Semipresencial,5,Desaprobado
+697,EST-1697,Medicina,Semestre 2,30,Femenino,Piura,CEBA,4.4,4,18.5,99.2,2,Sí,Sí,Semipresencial,1,Aprobado
+698,EST-1698,Ingeniería Industrial,Semestre 5,20,Masculino,Trujillo,Colegio Privado,2.4,4,10.9,65.4,0,No,Sí,Presencial,2,Desaprobado
+699,EST-1699,Derecho,Semestre 8,18,Femenino,Lima,Colegio Nacional,4.2,0,15.8,95.8,0,Sí,Sí,Virtual,1,Aprobado
+700,EST-1700,Sistemas,Semestre 4,25,Masculino,Arequipa,Colegio Privado,7.9,0,20,61.0,1,No,No,Presencial,1,Aprobado
+701,EST-1701,Contabilidad,Semestre 9,21,Masculino,Lima,Colegio Privado,2.9,0,13.3,81.0,0,No,No,Virtual,3,Aprobado
+702,EST-1702,Ingeniería Industrial,Semestre 5,20,Femenino,Chiclayo,Colegio Privado,4.2,0,12.0,92.4,1,No,Sí,Semipresencial,2,Aprobado
+703,EST-1703,Administración,Semestre 9,19,Femenino,Piura,Colegio Privado,1.5,0,15.3,94.5,2,No,Sí,Presencial,2,Aprobado
+704,EST-1704,Derecho,Semestre 10,22,Masculino,Piura,Colegio Nacional,6.1,4,10.4,90.3,2,No,Sí,Presencial,4,Desaprobado
+705,EST-1705,Administración,Semestre 9,25,Femenino,Cusco,CEBA,5.8,0,11.6,80.8,1,Sí,No,Presencial,5,Aprobado
+706,EST-1706,Psicología,Semestre 8,28,Masculino,Cusco,CEBA,1.4,4,14.7,65.6,1,No,Sí,Presencial,3,Aprobado
+707,EST-1707,Medicina,Semestre 2,30,Femenino,Lima,CEBA,2.2,0,12.0,62.2,1,No,Sí,Virtual,3,Aprobado
+708,EST-1708,Derecho,Semestre 7,19,Femenino,Cusco,CEBA,6.1,0,11.9,78.5,0,Sí,Sí,Presencial,3,Aprobado
+709,EST-1709,Derecho,Semestre 9,25,Masculino,Trujillo,Colegio Nacional,6.4,0,13.8,79.4,2,Sí,Sí,Semipresencial,2,Aprobado
+710,EST-1710,Medicina,Semestre 4,30,Femenino,Chiclayo,CEBA,4.8,8,17.0,87.3,0,No,Sí,Semipresencial,3,Aprobado
+711,EST-1711,Medicina,Semestre 9,18,Femenino,Arequipa,Colegio Nacional,5.5,0,12.9,79.6,1,Sí,No,Semipresencial,1,Aprobado
+712,EST-1712,Psicología,Semestre 7,23,Femenino,Lima,CEBA,4.3,8,16.2,89.6,0,Sí,No,Presencial,3,Aprobado
+713,EST-1713,Psicología,Semestre 8,26,Femenino,Piura,CEBA,4.7,4,8.7,80.9,1,No,Sí,Presencial,2,Desaprobado
+714,EST-1714,Medicina,Semestre 8,17,Masculino,Trujillo,Colegio Nacional,6.5,0,12.2,78.9,2,Sí,No,Semipresencial,2,Aprobado
+715,EST-1715,Ingeniería Industrial,Semestre 5,27,Masculino,Arequipa,Colegio Privado,7.3,0,13.6,87.7,0,No,Sí,Semipresencial,1,Aprobado
+716,EST-1716,Sistemas,Semestre 3,28,Femenino,Arequipa,Colegio Nacional,3.4,0,11.0,67.1,0,No,No,Virtual,5,Aprobado
+717,EST-1717,Contabilidad,Semestre 10,19,Masculino,Piura,CEBA,5.5,0,12.6,79.0,2,No,No,Presencial,2,Aprobado
+718,EST-1718,Psicología,Semestre 6,19,Masculino,Trujillo,Colegio Privado,2.8,0,12.5,85.8,0,No,Sí,Presencial,4,Aprobado
+719,EST-1719,Administración,Semestre 10,23,Masculino,Piura,CEBA,7.6,0,14.7,78.8,0,Sí,Sí,Virtual,5,Aprobado
+720,EST-1720,Contabilidad,Semestre 6,17,Femenino,Cusco,CEBA,7.7,0,12.2,77.0,0,No,Sí,Virtual,1,Aprobado
+721,EST-1721,Administración,Semestre 5,17,Femenino,Arequipa,Colegio Nacional,2.4,0,12.6,85.4,2,Sí,Sí,Presencial,4,Aprobado
+722,EST-1722,Sistemas,Semestre 9,28,Femenino,Trujillo,Colegio Nacional,3.3,0,12.6,67.1,0,Sí,Sí,Virtual,2,Aprobado
+723,EST-1723,Psicología,Semestre 5,18,Masculino,Arequipa,Colegio Privado,3.3,0,12.9,87.8,0,No,No,Virtual,4,Aprobado
+724,EST-1724,Ingeniería Industrial,Semestre 6,17,Masculino,Trujillo,Colegio Nacional,7.7,0,14.6,67.0,0,Sí,Sí,Virtual,1,Aprobado
+725,EST-1725,Derecho,Semestre 7,25,Femenino,Trujillo,Colegio Nacional,7.6,0,12.5,80.3,2,No,No,Presencial,1,Aprobado
+726,EST-1726,Derecho,Semestre 9,25,Masculino,Trujillo,CEBA,7.0,0,10.6,73.1,0,No,No,Semipresencial,4,Desaprobado
+727,EST-1727,Sistemas,Semestre 7,29,Femenino,Chiclayo,CEBA,4.1,4,12.6,61.2,0,No,Sí,Virtual,5,Aprobado
+728,EST-1728,Sistemas,Semestre 6,30,Masculino,Lima,CEBA,3.2,8,18.4,68.0,2,No,Sí,Virtual,5,Aprobado
+729,EST-1729,Ingeniería Industrial,Semestre 6,19,Masculino,Lima,Colegio Nacional,7.5,0,14.2,62.0,0,No,Sí,Presencial,5,Aprobado
+730,EST-1730,Sistemas,Semestre 2,22,Masculino,Chiclayo,CEBA,7.1,0,13.5,64.4,0,No,No,Virtual,1,Aprobado
+731,EST-1731,Medicina,Semestre 9,19,Femenino,Arequipa,Colegio Privado,5.8,0,13.1,78.4,2,No,No,Semipresencial,5,Aprobado
+732,EST-1732,Psicología,Semestre 4,24,Masculino,Trujillo,CEBA,7.3,4,15.5,87.4,0,No,Sí,Semipresencial,1,Aprobado
+733,EST-1733,Contabilidad,Semestre 3,21,Masculino,Arequipa,Colegio Nacional,2.5,0,9.0,62.8,2,Sí,Sí,Semipresencial,2,Desaprobado
+734,EST-1734,Sistemas,Semestre 3,27,Masculino,Cusco,Colegio Privado,1.0,0,12.8,83.1,0,No,Sí,Virtual,1,Aprobado
+735,EST-1735,Administración,Semestre 3,28,Masculino,Trujillo,Colegio Privado,4.9,0,15.0,76.2,2,Sí,No,Virtual,2,Aprobado
+736,EST-1736,Contabilidad,Semestre 6,28,Masculino,Trujillo,Colegio Nacional,7.8,8,13.7,83.2,1,No,No,Semipresencial,2,Aprobado
+737,EST-1737,Derecho,Semestre 2,30,Masculino,Chiclayo,Colegio Privado,6.4,4,10.8,65.8,0,No,Sí,Presencial,5,Desaprobado
+738,EST-1738,Administración,Semestre 8,18,Femenino,Arequipa,Colegio Nacional,4.2,0,16.0,64.7,1,No,Sí,Presencial,1,Aprobado
+739,EST-1739,Derecho,Semestre 10,26,Masculino,Arequipa,Colegio Nacional,2.5,4,18.1,88.0,0,Sí,Sí,Virtual,2,Aprobado
+740,EST-1740,Medicina,Semestre 6,20,Masculino,Cusco,CEBA,6.5,8,9.3,64.1,2,No,Sí,Semipresencial,4,Desaprobado
+741,EST-1741,Medicina,Semestre 8,28,Femenino,Piura,CEBA,7.2,0,14.8,66.1,0,No,Sí,Semipresencial,3,Aprobado
+742,EST-1742,Administración,Semestre 2,24,Masculino,Lima,Colegio Privado,5.2,8,15.6,74.7,0,No,No,Presencial,1,Aprobado
+743,EST-1743,Psicología,Semestre 10,29,Masculino,Lima,CEBA,4.7,4,13.2,86.9,0,No,Sí,Presencial,2,Aprobado
+744,EST-1744,Sistemas,Semestre 3,22,Femenino,Piura,CEBA,3.8,0,11.8,79.7,0,Sí,Sí,Virtual,3,Aprobado
+745,EST-1745,Derecho,Semestre 9,25,Femenino,Lima,Colegio Nacional,7.0,4,12.5,88.3,0,No,Sí,Presencial,2,Aprobado
+746,EST-1746,Contabilidad,Semestre 1,21,Masculino,Trujillo,Colegio Nacional,2.7,4,14.9,84.0,2,No,Sí,Presencial,4,Aprobado
+747,EST-1747,Sistemas,Semestre 10,18,Femenino,Arequipa,Colegio Privado,1.2,0,15.4,90.1,2,No,Sí,Virtual,1,Aprobado
+748,EST-1748,Administración,Semestre 9,17,Masculino,Chiclayo,CEBA,5.3,0,16.1,63.8,0,No,No,Virtual,1,Aprobado
+749,EST-1749,Derecho,Semestre 2,18,Femenino,Cusco,CEBA,2.0,0,14.9,61.8,0,No,Sí,Presencial,4,Aprobado
+750,EST-1750,Ingeniería Industrial,Semestre 1,26,Masculino,Lima,Colegio Nacional,6.4,0,13.9,60.2,1,No,Sí,Semipresencial,2,Aprobado
+751,EST-1751,Psicología,Semestre 1,19,Femenino,Piura,Colegio Nacional,6.1,0,10.5,89.2,0,No,Sí,Virtual,1,Desaprobado
+752,EST-1752,Contabilidad,Semestre 7,20,Masculino,Lima,Colegio Nacional,4.8,0,8.7,75.5,0,Sí,Sí,Virtual,3,Desaprobado
+753,EST-1753,Sistemas,Semestre 1,25,Femenino,Cusco,Colegio Nacional,5.8,8,14.9,55.4,0,No,Sí,Presencial,5,Aprobado
+754,EST-1754,Administración,Semestre 10,28,Femenino,Arequipa,CEBA,6.9,0,15.3,87.5,0,Sí,Sí,Semipresencial,5,Aprobado
+755,EST-1755,Sistemas,Semestre 8,17,Femenino,Piura,Colegio Privado,6.4,0,13.9,61.4,0,No,Sí,Virtual,5,Aprobado
+756,EST-1756,Sistemas,Semestre 5,19,Femenino,Lima,Colegio Privado,2.5,0,16.2,56.2,0,No,Sí,Presencial,2,Aprobado
+757,EST-1757,Derecho,Semestre 6,19,Femenino,Cusco,CEBA,4.4,0,11.6,62.5,2,Sí,No,Presencial,1,Aprobado
+758,EST-1758,Administración,Semestre 7,19,Masculino,Chiclayo,CEBA,1.9,0,12.8,67.7,0,No,Sí,Semipresencial,3,Aprobado
+759,EST-1759,Administración,Semestre 1,28,Femenino,Trujillo,Colegio Privado,6.0,0,14.4,55.8,0,No,No,Virtual,5,Aprobado
+760,EST-1760,Ingeniería Industrial,Semestre 10,22,Femenino,Lima,Colegio Nacional,4.1,0,13.7,71.7,1,No,Sí,Virtual,3,Aprobado
+761,EST-1761,Psicología,Semestre 8,17,Masculino,Chiclayo,Colegio Privado,1.8,0,9.5,90.9,2,Sí,Sí,Semipresencial,2,Desaprobado
+762,EST-1762,Ingeniería Industrial,Semestre 4,24,Masculino,Chiclayo,CEBA,3.8,0,12.1,77.0,1,Sí,Sí,Virtual,5,Aprobado
+763,EST-1763,Ingeniería Industrial,Semestre 8,19,Masculino,Cusco,Colegio Privado,5.1,0,14.3,70.4,0,No,Sí,Presencial,2,Aprobado
+764,EST-1764,Ingeniería Industrial,Semestre 4,24,Femenino,Cusco,Colegio Privado,6.0,0,12.6,58.6,0,No,Sí,Presencial,5,Aprobado
+765,EST-1765,Administración,Semestre 7,18,Femenino,Piura,Colegio Privado,5.9,0,16.7,63.2,2,No,No,Virtual,4,Aprobado
+766,EST-1766,Administración,Semestre 1,18,Femenino,Cusco,Colegio Privado,4.9,0,14.0,70.0,0,No,Sí,Virtual,4,Aprobado
+767,EST-1767,Ingeniería Industrial,Semestre 3,22,Femenino,Cusco,Colegio Privado,5.1,8,13.6,93.4,0,Sí,Sí,Presencial,3,Aprobado
+768,EST-1768,Contabilidad,Semestre 5,27,Masculino,Trujillo,Colegio Nacional,5.1,0,14.9,90.8,0,No,No,Presencial,4,Aprobado
+769,EST-1769,Derecho,Semestre 5,20,Masculino,Trujillo,Colegio Nacional,4.8,8,17.1,89.1,0,Sí,Sí,Presencial,2,Aprobado
+770,EST-1770,Derecho,Semestre 5,26,Femenino,Chiclayo,Colegio Nacional,4.5,8,15.1,68.4,2,No,No,Semipresencial,5,Aprobado
+771,EST-1771,Administración,Semestre 2,24,Masculino,Arequipa,Colegio Nacional,5.1,0,14.5,80.0,0,Sí,No,Virtual,4,Aprobado
+772,EST-1772,Ingeniería Industrial,Semestre 5,24,Masculino,Chiclayo,CEBA,4.4,0,11.2,66.2,0,No,No,Semipresencial,2,Aprobado
+773,EST-1773,Derecho,Semestre 10,21,Masculino,Arequipa,Colegio Privado,5.1,0,16.2,55.7,0,No,No,Presencial,2,Aprobado
+774,EST-1774,Psicología,Semestre 9,30,Femenino,Lima,CEBA,7.3,0,13.4,59.8,1,Sí,Sí,Presencial,1,Aprobado
+775,EST-1775,Contabilidad,Semestre 4,27,Masculino,Cusco,Colegio Nacional,5.9,8,10.5,94.8,2,No,Sí,Semipresencial,1,Desaprobado
+776,EST-1776,Derecho,Semestre 9,27,Femenino,Trujillo,Colegio Privado,5.1,0,12.0,96.8,2,Sí,Sí,Semipresencial,5,Aprobado
+777,EST-1777,Administración,Semestre 3,29,Masculino,Lima,Colegio Nacional,1.8,0,9.5,65.5,1,No,No,Virtual,1,Desaprobado
+778,EST-1778,Ingeniería Industrial,Semestre 9,23,Masculino,Trujillo,CEBA,4.3,4,12.9,85.0,0,No,No,Virtual,5,Aprobado
+779,EST-1779,Sistemas,Semestre 2,27,Masculino,Cusco,CEBA,5.7,0,10.6,91.8,0,No,No,Virtual,5,Desaprobado
+780,EST-1780,Medicina,Semestre 10,30,Femenino,Lima,CEBA,4.3,0,13.3,67.0,2,No,Sí,Virtual,1,Aprobado
+781,EST-1781,Contabilidad,Semestre 2,23,Femenino,Lima,Colegio Privado,1.3,8,12.5,67.8,2,No,Sí,Semipresencial,4,Aprobado
+782,EST-1782,Administración,Semestre 7,21,Masculino,Chiclayo,Colegio Privado,5.5,8,12.3,96.7,0,No,No,Semipresencial,5,Aprobado
+783,EST-1783,Ingeniería Industrial,Semestre 7,21,Masculino,Trujillo,CEBA,4.2,0,15.1,61.9,0,Sí,No,Presencial,2,Aprobado
+784,EST-1784,Contabilidad,Semestre 7,25,Femenino,Piura,CEBA,4.8,0,15.7,77.6,2,No,Sí,Semipresencial,5,Aprobado
+785,EST-1785,Derecho,Semestre 4,17,Masculino,Piura,Colegio Nacional,7.2,0,14.8,76.6,2,No,Sí,Presencial,4,Aprobado
+786,EST-1786,Ingeniería Industrial,Semestre 5,20,Femenino,Lima,Colegio Nacional,8.0,0,15.0,81.4,0,No,Sí,Presencial,2,Aprobado
+787,EST-1787,Medicina,Semestre 8,23,Masculino,Arequipa,Colegio Privado,7.3,0,14.2,96.3,0,Sí,No,Virtual,3,Aprobado
+788,EST-1788,Psicología,Semestre 5,19,Femenino,Trujillo,Colegio Nacional,2.8,0,15.2,82.7,1,No,Sí,Semipresencial,2,Aprobado
+789,EST-1789,Psicología,Semestre 7,30,Masculino,Piura,CEBA,1.4,4,18.1,57.9,2,No,Sí,Semipresencial,5,Aprobado
+790,EST-1790,Sistemas,Semestre 1,23,Femenino,Piura,Colegio Nacional,4.2,8,10.0,61.5,0,Sí,No,Presencial,3,Desaprobado
+791,EST-1791,Derecho,Semestre 6,19,Femenino,Trujillo,CEBA,7.4,0,9.3,79.6,2,No,No,Virtual,5,Desaprobado
+792,EST-1792,Contabilidad,Semestre 10,28,Masculino,Lima,CEBA,7.2,0,9.2,69.7,2,No,Sí,Presencial,1,Desaprobado
+793,EST-1793,Medicina,Semestre 10,19,Masculino,Cusco,Colegio Nacional,1.4,0,12.4,71.3,1,Sí,Sí,Virtual,1,Aprobado
+794,EST-1794,Administración,Semestre 1,30,Femenino,Chiclayo,CEBA,5.2,8,10.9,91.3,0,No,Sí,Presencial,2,Desaprobado
+795,EST-1795,Derecho,Semestre 2,26,Femenino,Arequipa,Colegio Nacional,2.8,0,11.5,55.3,0,No,Sí,Virtual,3,Aprobado
+796,EST-1796,Psicología,Semestre 7,27,Femenino,Cusco,Colegio Privado,7.1,8,12.1,82.6,1,No,No,Presencial,1,Aprobado
+797,EST-1797,Sistemas,Semestre 1,29,Femenino,Arequipa,Colegio Nacional,7.5,0,11.4,89.0,0,Sí,No,Semipresencial,3,Aprobado
+798,EST-1798,Ingeniería Industrial,Semestre 10,23,Femenino,Trujillo,CEBA,1.9,0,14.6,66.6,1,No,Sí,Virtual,2,Aprobado
+799,EST-1799,Ingeniería Industrial,Semestre 1,23,Masculino,Arequipa,Colegio Privado,5.4,8,12.1,57.4,1,No,Sí,Presencial,1,Aprobado
+800,EST-1800,Psicología,Semestre 8,24,Masculino,Lima,Colegio Nacional,5.9,4,12.4,69.0,0,No,Sí,Presencial,4,Aprobado
+801,EST-1801,Medicina,Semestre 5,18,Masculino,Lima,Colegio Privado,1.6,0,17.6,91.7,0,No,Sí,Semipresencial,1,Aprobado
+802,EST-1802,Psicología,Semestre 9,24,Masculino,Trujillo,Colegio Privado,6.0,8,10.9,60.8,0,No,Sí,Presencial,4,Desaprobado
+803,EST-1803,Sistemas,Semestre 7,21,Femenino,Trujillo,Colegio Nacional,7.0,4,17.1,96.4,0,No,Sí,Virtual,2,Aprobado
+804,EST-1804,Medicina,Semestre 6,26,Femenino,Piura,Colegio Nacional,6.1,8,15.4,57.2,2,No,Sí,Virtual,3,Aprobado
+805,EST-1805,Ingeniería Industrial,Semestre 3,27,Femenino,Trujillo,CEBA,4.9,0,8.4,71.3,0,Sí,Sí,Virtual,4,Desaprobado
+806,EST-1806,Medicina,Semestre 5,24,Masculino,Chiclayo,Colegio Privado,3.4,0,13.4,94.1,0,Sí,Sí,Virtual,2,Aprobado
+807,EST-1807,Derecho,Semestre 9,29,Masculino,Arequipa,CEBA,6.2,4,12.1,91.7,0,No,No,Virtual,4,Aprobado
+808,EST-1808,Psicología,Semestre 3,19,Femenino,Trujillo,CEBA,1.2,0,10.3,94.0,2,No,Sí,Presencial,1,Desaprobado
+809,EST-1809,Ingeniería Industrial,Semestre 9,29,Femenino,Piura,Colegio Nacional,6.9,8,14.9,92.2,0,No,Sí,Virtual,1,Aprobado
+810,EST-1810,Derecho,Semestre 9,30,Masculino,Chiclayo,CEBA,2.0,8,7.2,95.2,0,No,Sí,Semipresencial,1,Desaprobado
+811,EST-1811,Derecho,Semestre 2,18,Femenino,Trujillo,Colegio Privado,6.0,0,11.2,67.9,0,No,Sí,Semipresencial,2,Aprobado
+812,EST-1812,Contabilidad,Semestre 6,21,Masculino,Cusco,CEBA,4.0,8,15.2,64.5,2,No,Sí,Semipresencial,4,Aprobado
+813,EST-1813,Ingeniería Industrial,Semestre 2,27,Femenino,Piura,CEBA,5.8,0,13.7,61.6,1,No,No,Semipresencial,5,Aprobado
+814,EST-1814,Sistemas,Semestre 3,28,Masculino,Trujillo,Colegio Privado,5.2,0,16.9,99.7,0,No,Sí,Semipresencial,4,Aprobado
+815,EST-1815,Contabilidad,Semestre 3,23,Masculino,Arequipa,CEBA,2.6,0,18.2,79.3,1,No,Sí,Semipresencial,3,Aprobado
+816,EST-1816,Derecho,Semestre 4,24,Femenino,Lima,Colegio Privado,2.1,0,7.9,65.7,0,No,Sí,Presencial,5,Desaprobado
+817,EST-1817,Administración,Semestre 10,19,Masculino,Lima,Colegio Nacional,4.6,0,12.7,81.0,0,No,Sí,Presencial,1,Aprobado
+818,EST-1818,Administración,Semestre 4,17,Masculino,Lima,Colegio Nacional,1.1,0,13.4,86.1,1,No,No,Semipresencial,4,Aprobado
+819,EST-1819,Medicina,Semestre 10,30,Masculino,Trujillo,Colegio Nacional,4.9,4,13.2,79.6,0,No,Sí,Semipresencial,4,Aprobado
+820,EST-1820,Derecho,Semestre 4,21,Femenino,Piura,CEBA,7.5,0,12.3,83.9,0,Sí,No,Presencial,3,Aprobado
+821,EST-1821,Contabilidad,Semestre 4,21,Femenino,Arequipa,Colegio Nacional,3.9,8,12.0,59.4,0,No,Sí,Virtual,4,Aprobado
+822,EST-1822,Contabilidad,Semestre 5,28,Femenino,Chiclayo,Colegio Privado,5.1,4,16.9,92.5,0,Sí,Sí,Virtual,4,Aprobado
+823,EST-1823,Ingeniería Industrial,Semestre 5,18,Masculino,Cusco,CEBA,1.1,0,10.2,68.5,0,Sí,Sí,Virtual,3,Desaprobado
+824,EST-1824,Psicología,Semestre 2,26,Masculino,Trujillo,CEBA,6.7,8,9.1,67.1,2,No,Sí,Presencial,5,Desaprobado
+825,EST-1825,Psicología,Semestre 7,25,Femenino,Lima,CEBA,2.4,8,15.5,80.5,2,No,Sí,Presencial,4,Aprobado
+826,EST-1826,Psicología,Semestre 9,25,Masculino,Trujillo,CEBA,4.9,8,15.9,60.3,2,No,Sí,Virtual,3,Aprobado
+827,EST-1827,Contabilidad,Semestre 3,24,Masculino,Cusco,CEBA,6.9,8,11.2,86.2,0,No,Sí,Virtual,1,Aprobado
+828,EST-1828,Sistemas,Semestre 8,27,Masculino,Piura,Colegio Nacional,4.7,8,14.2,92.4,0,No,Sí,Semipresencial,3,Aprobado
+829,EST-1829,Administración,Semestre 6,18,Femenino,Chiclayo,Colegio Nacional,6.5,0,11.6,98.7,0,No,No,Semipresencial,4,Aprobado
+830,EST-1830,Psicología,Semestre 3,21,Femenino,Arequipa,Colegio Privado,3.7,0,15.8,90.3,0,No,Sí,Virtual,1,Aprobado
+831,EST-1831,Administración,Semestre 3,19,Masculino,Lima,CEBA,5.2,0,10.5,58.4,0,No,Sí,Virtual,3,Desaprobado
+832,EST-1832,Contabilidad,Semestre 5,24,Masculino,Arequipa,Colegio Privado,6.8,0,13.9,69.4,2,No,Sí,Virtual,5,Aprobado
+833,EST-1833,Medicina,Semestre 1,26,Femenino,Arequipa,Colegio Nacional,1.1,0,15.8,96.6,0,No,Sí,Presencial,1,Aprobado
+834,EST-1834,Sistemas,Semestre 5,30,Masculino,Lima,Colegio Privado,4.3,0,14.5,77.6,2,No,Sí,Semipresencial,1,Aprobado
+835,EST-1835,Administración,Semestre 9,19,Femenino,Lima,Colegio Privado,5.8,0,13.1,61.1,1,Sí,No,Presencial,5,Aprobado
+836,EST-1836,Sistemas,Semestre 1,22,Masculino,Cusco,Colegio Nacional,7.6,0,11.7,59.1,2,No,Sí,Semipresencial,5,Aprobado
+837,EST-1837,Contabilidad,Semestre 2,19,Masculino,Lima,Colegio Privado,4.0,0,13.5,71.3,1,Sí,Sí,Presencial,2,Aprobado
+838,EST-1838,Derecho,Semestre 7,22,Femenino,Chiclayo,Colegio Privado,5.8,0,12.8,98.1,0,Sí,Sí,Presencial,5,Aprobado
+839,EST-1839,Sistemas,Semestre 3,26,Femenino,Trujillo,Colegio Privado,4.7,4,10.8,93.9,1,No,Sí,Presencial,5,Desaprobado
+840,EST-1840,Sistemas,Semestre 7,28,Femenino,Piura,Colegio Nacional,1.6,8,11.7,90.7,2,No,No,Presencial,2,Aprobado
+841,EST-1841,Ingeniería Industrial,Semestre 2,21,Femenino,Arequipa,CEBA,3.3,0,11.6,82.5,0,No,Sí,Virtual,4,Aprobado
+842,EST-1842,Contabilidad,Semestre 8,25,Femenino,Piura,Colegio Privado,6.3,0,16.1,70.2,0,No,Sí,Presencial,4,Aprobado
+843,EST-1843,Psicología,Semestre 7,20,Femenino,Arequipa,Colegio Privado,5.1,0,20,95.1,2,No,Sí,Semipresencial,2,Aprobado
+844,EST-1844,Psicología,Semestre 5,19,Masculino,Cusco,Colegio Privado,4.8,0,13.0,69.9,0,No,No,Virtual,3,Aprobado
+845,EST-1845,Contabilidad,Semestre 10,22,Masculino,Lima,Colegio Privado,1.6,4,15.2,87.8,0,Sí,Sí,Semipresencial,3,Aprobado
+846,EST-1846,Medicina,Semestre 5,17,Femenino,Piura,Colegio Privado,5.7,0,16.2,82.0,0,Sí,Sí,Presencial,1,Aprobado
+847,EST-1847,Medicina,Semestre 10,17,Masculino,Cusco,CEBA,2.0,0,14.8,75.0,1,Sí,Sí,Semipresencial,2,Aprobado
+848,EST-1848,Administración,Semestre 6,22,Masculino,Arequipa,Colegio Privado,6.7,0,9.8,86.4,0,No,Sí,Virtual,1,Desaprobado
+849,EST-1849,Contabilidad,Semestre 10,30,Femenino,Arequipa,CEBA,7.7,0,14.9,91.6,0,Sí,Sí,Presencial,1,Aprobado
+850,EST-1850,Sistemas,Semestre 6,27,Femenino,Lima,Colegio Privado,5.8,8,15.7,66.7,2,No,Sí,Presencial,4,Aprobado
+851,EST-1851,Medicina,Semestre 8,20,Masculino,Lima,Colegio Nacional,6.9,4,12.8,70.9,2,No,Sí,Virtual,2,Aprobado
+852,EST-1852,Medicina,Semestre 5,26,Femenino,Trujillo,Colegio Nacional,2.5,0,13.1,89.8,0,No,Sí,Presencial,1,Aprobado
+853,EST-1853,Psicología,Semestre 4,17,Femenino,Piura,CEBA,4.5,0,12.2,57.9,2,No,Sí,Presencial,2,Aprobado
+854,EST-1854,Contabilidad,Semestre 9,22,Femenino,Cusco,Colegio Nacional,6.3,0,9.5,95.9,2,No,Sí,Presencial,1,Desaprobado
+855,EST-1855,Psicología,Semestre 1,24,Femenino,Chiclayo,Colegio Privado,5.0,8,14.0,80.7,2,Sí,Sí,Virtual,5,Aprobado
+856,EST-1856,Ingeniería Industrial,Semestre 5,29,Masculino,Piura,Colegio Privado,5.9,0,13.5,99.8,2,No,Sí,Virtual,2,Aprobado
+857,EST-1857,Medicina,Semestre 10,22,Masculino,Arequipa,CEBA,7.0,0,16.4,72.0,0,No,Sí,Virtual,1,Aprobado
+858,EST-1858,Ingeniería Industrial,Semestre 1,24,Masculino,Cusco,CEBA,2.5,4,13.6,69.1,0,No,Sí,Virtual,3,Aprobado
+859,EST-1859,Derecho,Semestre 3,17,Masculino,Lima,Colegio Nacional,5.4,0,11.8,90.1,0,No,Sí,Semipresencial,3,Aprobado
+860,EST-1860,Derecho,Semestre 1,17,Femenino,Piura,Colegio Privado,5.5,0,10.7,95.2,0,No,Sí,Presencial,1,Desaprobado
+861,EST-1861,Administración,Semestre 1,18,Femenino,Piura,CEBA,1.6,0,12.1,61.1,0,No,Sí,Semipresencial,4,Aprobado
+862,EST-1862,Contabilidad,Semestre 8,30,Femenino,Lima,Colegio Nacional,5.0,0,14.6,58.9,2,No,Sí,Presencial,2,Aprobado
+863,EST-1863,Medicina,Semestre 7,29,Femenino,Cusco,Colegio Nacional,7.2,0,14.5,71.7,2,No,Sí,Semipresencial,3,Aprobado
+864,EST-1864,Administración,Semestre 10,17,Masculino,Arequipa,Colegio Nacional,7.4,0,12.6,60.2,0,No,Sí,Virtual,5,Aprobado
+865,EST-1865,Ingeniería Industrial,Semestre 3,27,Masculino,Cusco,Colegio Nacional,6.6,0,18.5,78.6,0,No,Sí,Presencial,3,Aprobado
+866,EST-1866,Psicología,Semestre 9,20,Masculino,Chiclayo,CEBA,4.7,0,15.7,79.8,0,No,No,Presencial,4,Aprobado
+867,EST-1867,Derecho,Semestre 7,25,Femenino,Piura,Colegio Nacional,1.3,0,13.5,96.3,1,No,Sí,Semipresencial,5,Aprobado
+868,EST-1868,Psicología,Semestre 10,19,Masculino,Arequipa,CEBA,6.6,0,9.2,67.4,0,Sí,Sí,Virtual,5,Desaprobado
+869,EST-1869,Ingeniería Industrial,Semestre 3,17,Femenino,Lima,Colegio Privado,2.2,0,14.0,60.7,0,No,Sí,Virtual,1,Aprobado
+870,EST-1870,Contabilidad,Semestre 8,27,Femenino,Piura,CEBA,2.5,0,15.5,96.6,2,Sí,Sí,Semipresencial,4,Aprobado
+871,EST-1871,Medicina,Semestre 4,17,Masculino,Arequipa,Colegio Nacional,5.7,0,13.1,60.7,0,Sí,Sí,Semipresencial,2,Aprobado
+872,EST-1872,Psicología,Semestre 8,22,Masculino,Arequipa,CEBA,7.0,0,9.4,86.3,0,No,Sí,Presencial,2,Desaprobado
+873,EST-1873,Contabilidad,Semestre 7,17,Femenino,Cusco,Colegio Privado,3.9,0,13.3,99.3,0,No,Sí,Virtual,4,Aprobado
+874,EST-1874,Ingeniería Industrial,Semestre 10,26,Masculino,Cusco,Colegio Privado,4.8,0,13.6,89.6,0,No,Sí,Virtual,4,Aprobado
+875,EST-1875,Ingeniería Industrial,Semestre 10,30,Femenino,Lima,CEBA,7.6,8,13.5,60.4,0,No,Sí,Virtual,5,Aprobado
+876,EST-1876,Administración,Semestre 7,19,Masculino,Piura,Colegio Nacional,5.0,0,10.4,91.1,0,Sí,No,Virtual,4,Desaprobado
+877,EST-1877,Derecho,Semestre 7,22,Masculino,Lima,CEBA,7.8,4,16.5,75.7,0,No,Sí,Semipresencial,4,Aprobado
+878,EST-1878,Contabilidad,Semestre 7,22,Femenino,Cusco,Colegio Nacional,1.4,8,8.9,67.9,0,No,Sí,Semipresencial,4,Desaprobado
+879,EST-1879,Derecho,Semestre 5,29,Masculino,Arequipa,Colegio Nacional,2.3,0,11.4,68.6,2,No,Sí,Virtual,4,Aprobado
+880,EST-1880,Psicología,Semestre 3,30,Femenino,Chiclayo,CEBA,1.8,0,12.6,98.6,0,No,No,Semipresencial,2,Aprobado
+881,EST-1881,Contabilidad,Semestre 6,27,Femenino,Arequipa,CEBA,2.1,8,15.6,98.0,2,No,Sí,Presencial,5,Aprobado
+882,EST-1882,Sistemas,Semestre 5,28,Femenino,Arequipa,Colegio Nacional,1.6,8,10.6,80.7,1,No,Sí,Semipresencial,2,Desaprobado
+883,EST-1883,Psicología,Semestre 5,19,Masculino,Lima,Colegio Nacional,7.2,0,12.3,65.6,0,No,Sí,Semipresencial,1,Aprobado
+884,EST-1884,Sistemas,Semestre 6,27,Femenino,Cusco,Colegio Privado,4.7,4,11.4,56.3,0,No,No,Virtual,4,Aprobado
+885,EST-1885,Derecho,Semestre 7,28,Femenino,Trujillo,CEBA,7.3,0,12.4,96.2,0,No,Sí,Virtual,2,Aprobado
+886,EST-1886,Psicología,Semestre 5,23,Femenino,Arequipa,Colegio Nacional,7.5,8,7.6,90.0,1,Sí,No,Presencial,2,Desaprobado
+887,EST-1887,Contabilidad,Semestre 6,22,Femenino,Piura,Colegio Nacional,1.2,0,8.4,97.2,0,Sí,Sí,Virtual,2,Desaprobado
+888,EST-1888,Derecho,Semestre 6,23,Masculino,Arequipa,Colegio Privado,3.8,4,11.0,63.2,0,Sí,No,Semipresencial,3,Aprobado
+889,EST-1889,Ingeniería Industrial,Semestre 10,21,Femenino,Lima,Colegio Privado,2.3,0,15.4,99.9,0,No,Sí,Virtual,2,Aprobado
+890,EST-1890,Administración,Semestre 5,28,Masculino,Lima,CEBA,6.7,4,12.7,80.5,0,No,Sí,Semipresencial,1,Aprobado
+891,EST-1891,Psicología,Semestre 2,25,Femenino,Trujillo,Colegio Nacional,6.8,0,14.3,71.6,2,No,Sí,Presencial,5,Aprobado
+892,EST-1892,Sistemas,Semestre 6,27,Femenino,Lima,Colegio Nacional,3.0,0,14.5,74.5,2,No,Sí,Virtual,3,Aprobado
+893,EST-1893,Medicina,Semestre 4,19,Femenino,Cusco,Colegio Privado,7.1,0,16.9,86.1,1,No,Sí,Presencial,2,Aprobado
+894,EST-1894,Psicología,Semestre 10,23,Masculino,Chiclayo,Colegio Nacional,5.8,4,12.0,63.5,1,Sí,Sí,Semipresencial,3,Aprobado
+895,EST-1895,Sistemas,Semestre 6,19,Masculino,Arequipa,Colegio Privado,6.7,0,14.3,96.7,0,No,Sí,Semipresencial,1,Aprobado
+896,EST-1896,Medicina,Semestre 3,19,Masculino,Piura,Colegio Privado,1.5,0,13.1,63.4,1,No,Sí,Presencial,4,Aprobado
+897,EST-1897,Medicina,Semestre 10,29,Masculino,Lima,Colegio Nacional,1.9,0,13.8,83.2,0,No,Sí,Virtual,1,Aprobado
+898,EST-1898,Contabilidad,Semestre 10,22,Femenino,Arequipa,Colegio Privado,6.0,8,10.4,89.9,0,Sí,Sí,Presencial,5,Desaprobado
+899,EST-1899,Derecho,Semestre 6,22,Masculino,Lima,Colegio Privado,6.8,0,14.7,61.8,1,No,Sí,Virtual,5,Aprobado
+900,EST-1900,Medicina,Semestre 8,28,Femenino,Lima,CEBA,6.8,0,12.7,90.2,0,No,Sí,Virtual,4,Aprobado
+901,EST-1901,Psicología,Semestre 1,23,Masculino,Arequipa,Colegio Privado,1.6,0,10.9,78.0,1,No,Sí,Presencial,5,Desaprobado
+902,EST-1902,Ingeniería Industrial,Semestre 2,24,Femenino,Chiclayo,CEBA,1.9,4,12.6,59.5,2,No,Sí,Virtual,1,Aprobado
+903,EST-1903,Derecho,Semestre 5,30,Masculino,Arequipa,Colegio Nacional,2.8,4,11.3,88.9,0,No,Sí,Semipresencial,2,Aprobado
+904,EST-1904,Ingeniería Industrial,Semestre 9,27,Masculino,Chiclayo,Colegio Privado,1.7,8,13.8,68.1,0,No,Sí,Virtual,2,Aprobado
+905,EST-1905,Psicología,Semestre 1,19,Masculino,Lima,CEBA,6.7,0,7.7,64.5,0,No,Sí,Presencial,4,Desaprobado
+906,EST-1906,Ingeniería Industrial,Semestre 9,21,Masculino,Piura,Colegio Privado,3.8,4,8.2,67.4,0,Sí,No,Presencial,3,Desaprobado
+907,EST-1907,Contabilidad,Semestre 9,19,Masculino,Piura,CEBA,1.1,0,12.6,72.3,1,Sí,Sí,Virtual,4,Aprobado
+908,EST-1908,Psicología,Semestre 6,18,Femenino,Piura,Colegio Nacional,3.2,0,12.0,67.5,1,Sí,Sí,Presencial,3,Aprobado
+909,EST-1909,Contabilidad,Semestre 2,18,Masculino,Piura,CEBA,4.0,0,13.3,80.5,0,No,No,Presencial,3,Aprobado
+910,EST-1910,Medicina,Semestre 10,23,Masculino,Cusco,Colegio Nacional,5.1,0,12.6,81.6,1,No,Sí,Presencial,2,Aprobado
+911,EST-1911,Contabilidad,Semestre 1,19,Masculino,Trujillo,Colegio Nacional,4.0,0,13.7,83.0,1,Sí,Sí,Presencial,1,Aprobado
+912,EST-1912,Administración,Semestre 10,29,Femenino,Arequipa,Colegio Nacional,6.0,8,13.9,73.2,2,No,No,Presencial,1,Aprobado
+913,EST-1913,Psicología,Semestre 7,24,Femenino,Chiclayo,CEBA,2.6,8,15.1,74.7,1,Sí,No,Virtual,3,Aprobado
+914,EST-1914,Administración,Semestre 6,30,Masculino,Chiclayo,Colegio Privado,5.5,0,13.4,97.3,2,No,Sí,Virtual,1,Aprobado
+915,EST-1915,Administración,Semestre 5,17,Masculino,Arequipa,Colegio Nacional,7.7,0,11.4,83.7,0,No,Sí,Semipresencial,2,Aprobado
+916,EST-1916,Contabilidad,Semestre 2,30,Femenino,Trujillo,Colegio Privado,1.2,0,9.6,76.9,1,No,Sí,Presencial,5,Desaprobado
+917,EST-1917,Ingeniería Industrial,Semestre 1,19,Femenino,Piura,Colegio Privado,3.9,0,11.2,68.9,1,No,No,Virtual,3,Aprobado
+918,EST-1918,Psicología,Semestre 2,30,Masculino,Cusco,Colegio Nacional,2.4,0,12.6,74.2,0,No,Sí,Virtual,1,Aprobado
+919,EST-1919,Medicina,Semestre 6,20,Masculino,Lima,CEBA,4.3,0,11.4,67.3,1,No,No,Semipresencial,4,Aprobado
+920,EST-1920,Administración,Semestre 6,26,Masculino,Trujillo,Colegio Privado,5.9,0,12.2,69.4,0,No,No,Presencial,1,Aprobado
+921,EST-1921,Derecho,Semestre 3,19,Femenino,Piura,Colegio Privado,4.2,0,12.3,65.6,0,No,Sí,Virtual,5,Aprobado
+922,EST-1922,Psicología,Semestre 5,27,Femenino,Lima,Colegio Privado,4.0,0,11.2,98.8,0,No,Sí,Semipresencial,3,Aprobado
+923,EST-1923,Psicología,Semestre 2,26,Masculino,Piura,Colegio Privado,7.5,8,13.6,92.5,0,No,No,Virtual,3,Aprobado
+924,EST-1924,Ingeniería Industrial,Semestre 5,25,Femenino,Arequipa,CEBA,6.3,8,16.9,62.7,0,Sí,Sí,Semipresencial,5,Aprobado
+925,EST-1925,Medicina,Semestre 8,20,Masculino,Lima,CEBA,7.9,8,10.3,81.2,0,Sí,Sí,Virtual,2,Desaprobado
+926,EST-1926,Ingeniería Industrial,Semestre 3,28,Femenino,Arequipa,Colegio Privado,2.2,4,9.5,89.3,1,No,Sí,Semipresencial,5,Desaprobado
+927,EST-1927,Contabilidad,Semestre 7,22,Femenino,Trujillo,Colegio Privado,4.3,8,16.4,56.7,0,Sí,Sí,Presencial,3,Aprobado
+928,EST-1928,Medicina,Semestre 3,26,Masculino,Arequipa,CEBA,2.6,0,16.7,92.0,0,No,Sí,Virtual,2,Aprobado
+929,EST-1929,Sistemas,Semestre 6,23,Femenino,Lima,CEBA,7.1,8,12.8,69.9,0,No,Sí,Semipresencial,5,Aprobado
+930,EST-1930,Ingeniería Industrial,Semestre 4,21,Masculino,Lima,Colegio Nacional,5.9,8,11.1,68.4,0,No,No,Presencial,4,Aprobado
+931,EST-1931,Derecho,Semestre 9,22,Masculino,Trujillo,Colegio Privado,1.3,0,13.0,92.3,0,No,Sí,Virtual,2,Aprobado
+932,EST-1932,Contabilidad,Semestre 3,23,Femenino,Piura,Colegio Nacional,2.5,0,15.0,55.8,0,No,No,Presencial,5,Aprobado
+933,EST-1933,Sistemas,Semestre 9,27,Femenino,Trujillo,Colegio Nacional,3.2,0,11.7,88.9,0,No,Sí,Virtual,4,Aprobado
+934,EST-1934,Administración,Semestre 5,17,Femenino,Lima,Colegio Nacional,3.1,0,12.6,92.9,0,No,Sí,Presencial,5,Aprobado
+935,EST-1935,Derecho,Semestre 9,21,Masculino,Piura,Colegio Nacional,4.0,0,15.2,87.8,0,No,Sí,Presencial,2,Aprobado
+936,EST-1936,Ingeniería Industrial,Semestre 3,19,Masculino,Lima,Colegio Nacional,3.3,0,17.3,80.8,0,No,Sí,Presencial,1,Aprobado
+937,EST-1937,Psicología,Semestre 5,24,Femenino,Piura,CEBA,4.1,0,12.2,75.5,0,No,No,Virtual,2,Aprobado
+938,EST-1938,Administración,Semestre 6,28,Masculino,Chiclayo,CEBA,1.4,0,11.2,83.9,0,Sí,Sí,Semipresencial,2,Aprobado
+939,EST-1939,Sistemas,Semestre 5,24,Femenino,Cusco,Colegio Nacional,2.2,0,14.3,97.8,0,Sí,Sí,Semipresencial,5,Aprobado
+940,EST-1940,Ingeniería Industrial,Semestre 1,24,Masculino,Cusco,CEBA,6.0,0,17.4,84.8,0,No,Sí,Virtual,3,Aprobado
+941,EST-1941,Medicina,Semestre 5,25,Masculino,Piura,CEBA,4.2,0,14.9,83.6,1,No,Sí,Presencial,4,Aprobado
+942,EST-1942,Ingeniería Industrial,Semestre 5,23,Femenino,Piura,Colegio Nacional,3.5,8,11.0,65.2,1,No,No,Presencial,2,Aprobado
+943,EST-1943,Contabilidad,Semestre 3,26,Masculino,Arequipa,Colegio Privado,1.3,8,14.0,72.7,2,No,Sí,Presencial,5,Aprobado
+944,EST-1944,Psicología,Semestre 4,26,Masculino,Lima,CEBA,6.4,0,11.3,90.7,0,No,Sí,Virtual,1,Aprobado
+945,EST-1945,Ingeniería Industrial,Semestre 9,20,Femenino,Chiclayo,Colegio Nacional,5.9,8,8.7,82.6,0,No,Sí,Semipresencial,4,Desaprobado
+946,EST-1946,Derecho,Semestre 4,19,Femenino,Chiclayo,Colegio Nacional,3.5,0,16.3,81.4,2,No,Sí,Virtual,2,Aprobado
+947,EST-1947,Administración,Semestre 2,19,Masculino,Trujillo,Colegio Privado,2.0,0,11.0,66.5,0,No,Sí,Presencial,2,Aprobado
+948,EST-1948,Ingeniería Industrial,Semestre 3,23,Masculino,Chiclayo,CEBA,2.2,0,13.6,85.8,0,No,Sí,Presencial,2,Aprobado
+949,EST-1949,Contabilidad,Semestre 4,21,Femenino,Lima,Colegio Nacional,3.1,0,11.9,77.5,2,No,Sí,Presencial,3,Aprobado
+950,EST-1950,Derecho,Semestre 6,27,Femenino,Trujillo,CEBA,3.6,8,18.0,85.8,0,No,Sí,Semipresencial,4,Aprobado
+951,EST-1951,Psicología,Semestre 3,23,Femenino,Cusco,Colegio Privado,5.4,0,16.2,88.3,1,No,Sí,Virtual,2,Aprobado
+952,EST-1952,Administración,Semestre 3,22,Masculino,Lima,CEBA,5.0,0,17.8,73.8,1,No,Sí,Virtual,2,Aprobado
+953,EST-1953,Medicina,Semestre 10,19,Femenino,Trujillo,CEBA,2.1,0,13.3,96.6,1,No,Sí,Semipresencial,2,Aprobado
+954,EST-1954,Psicología,Semestre 10,20,Femenino,Chiclayo,Colegio Nacional,4.1,4,14.4,85.1,0,No,Sí,Presencial,5,Aprobado
+955,EST-1955,Psicología,Semestre 7,18,Masculino,Chiclayo,Colegio Nacional,3.3,0,13.3,84.1,2,No,Sí,Presencial,2,Aprobado
+956,EST-1956,Sistemas,Semestre 9,30,Masculino,Arequipa,Colegio Nacional,1.3,0,16.5,80.8,0,No,Sí,Presencial,1,Aprobado
+957,EST-1957,Contabilidad,Semestre 2,28,Femenino,Lima,Colegio Nacional,3.1,0,12.8,94.1,2,No,No,Semipresencial,4,Aprobado
+958,EST-1958,Derecho,Semestre 2,22,Masculino,Cusco,Colegio Nacional,2.8,8,10.5,57.6,0,No,Sí,Semipresencial,1,Desaprobado
+959,EST-1959,Psicología,Semestre 9,24,Femenino,Chiclayo,Colegio Nacional,5.5,4,13.6,69.7,1,No,Sí,Semipresencial,4,Aprobado
+960,EST-1960,Medicina,Semestre 7,19,Masculino,Lima,Colegio Nacional,2.5,0,15.7,84.6,0,No,No,Presencial,2,Aprobado
+961,EST-1961,Contabilidad,Semestre 1,28,Masculino,Lima,Colegio Privado,1.4,0,14.5,64.8,0,No,No,Semipresencial,5,Aprobado
+962,EST-1962,Administración,Semestre 8,30,Masculino,Lima,CEBA,6.3,8,15.1,82.4,2,No,Sí,Semipresencial,2,Aprobado
+963,EST-1963,Ingeniería Industrial,Semestre 1,20,Masculino,Chiclayo,Colegio Nacional,7.1,4,10.1,88.5,0,Sí,Sí,Semipresencial,3,Desaprobado
+964,EST-1964,Administración,Semestre 6,25,Masculino,Piura,Colegio Nacional,3.8,0,15.7,55.2,0,No,Sí,Semipresencial,3,Aprobado
+965,EST-1965,Contabilidad,Semestre 1,25,Femenino,Piura,CEBA,5.8,4,15.4,84.7,2,Sí,Sí,Virtual,4,Aprobado
+966,EST-1966,Sistemas,Semestre 3,24,Masculino,Cusco,Colegio Privado,6.3,0,10.6,93.6,0,No,No,Semipresencial,2,Desaprobado
+967,EST-1967,Derecho,Semestre 2,22,Masculino,Cusco,CEBA,5.4,8,17.1,89.6,0,No,No,Virtual,1,Aprobado
+968,EST-1968,Ingeniería Industrial,Semestre 2,18,Masculino,Lima,CEBA,2.3,0,11.3,84.9,0,No,Sí,Semipresencial,5,Aprobado
+969,EST-1969,Medicina,Semestre 9,20,Femenino,Cusco,Colegio Privado,3.4,0,10.2,93.5,2,No,Sí,Virtual,1,Desaprobado
+970,EST-1970,Medicina,Semestre 2,17,Masculino,Chiclayo,Colegio Privado,4.0,0,14.3,83.3,0,No,Sí,Presencial,5,Aprobado
+971,EST-1971,Derecho,Semestre 2,19,Femenino,Piura,CEBA,4.3,0,11.1,75.7,2,Sí,Sí,Semipresencial,5,Aprobado
+972,EST-1972,Derecho,Semestre 4,28,Femenino,Chiclayo,Colegio Privado,3.1,4,14.4,63.0,0,No,No,Semipresencial,4,Aprobado
+973,EST-1973,Sistemas,Semestre 7,19,Masculino,Trujillo,Colegio Privado,5.3,0,10.6,61.2,1,No,Sí,Presencial,5,Desaprobado
+974,EST-1974,Contabilidad,Semestre 10,27,Femenino,Chiclayo,Colegio Privado,4.0,0,17.2,89.4,0,No,Sí,Presencial,4,Aprobado
+975,EST-1975,Psicología,Semestre 10,23,Femenino,Trujillo,CEBA,5.1,0,16.0,82.8,1,Sí,Sí,Semipresencial,5,Aprobado
+976,EST-1976,Contabilidad,Semestre 8,25,Masculino,Piura,CEBA,3.5,8,14.5,93.3,0,No,Sí,Virtual,1,Aprobado
+977,EST-1977,Psicología,Semestre 2,24,Masculino,Trujillo,Colegio Privado,2.7,4,10.0,64.3,2,Sí,No,Virtual,3,Desaprobado
+978,EST-1978,Sistemas,Semestre 1,26,Masculino,Arequipa,Colegio Privado,2.2,8,13.1,91.3,0,No,Sí,Presencial,1,Aprobado
+979,EST-1979,Ingeniería Industrial,Semestre 8,23,Masculino,Arequipa,Colegio Nacional,3.8,8,12.8,92.8,0,No,Sí,Semipresencial,3,Aprobado
+980,EST-1980,Derecho,Semestre 9,25,Masculino,Piura,Colegio Privado,2.3,0,13.0,69.8,0,No,No,Virtual,3,Aprobado
+981,EST-1981,Ingeniería Industrial,Semestre 4,19,Femenino,Chiclayo,Colegio Privado,7.5,0,11.2,55.6,0,No,Sí,Presencial,3,Aprobado
+982,EST-1982,Sistemas,Semestre 10,29,Femenino,Piura,Colegio Nacional,5.2,0,14.3,55.8,0,No,Sí,Virtual,1,Aprobado
+983,EST-1983,Medicina,Semestre 9,30,Femenino,Arequipa,Colegio Privado,7.3,0,10.5,77.6,1,Sí,Sí,Semipresencial,5,Desaprobado
+984,EST-1984,Ingeniería Industrial,Semestre 1,18,Femenino,Trujillo,Colegio Privado,5.4,0,14.8,64.2,0,Sí,Sí,Virtual,2,Aprobado
+985,EST-1985,Derecho,Semestre 3,26,Femenino,Lima,Colegio Privado,7.6,4,9.8,98.0,2,No,Sí,Presencial,2,Desaprobado
+986,EST-1986,Ingeniería Industrial,Semestre 3,22,Masculino,Arequipa,Colegio Nacional,7.4,8,13.9,81.9,1,No,Sí,Presencial,4,Aprobado
+987,EST-1987,Ingeniería Industrial,Semestre 10,22,Femenino,Chiclayo,Colegio Privado,2.7,0,12.9,77.5,1,No,Sí,Virtual,5,Aprobado
+988,EST-1988,Administración,Semestre 10,26,Femenino,Lima,Colegio Nacional,4.1,0,13.7,59.3,0,No,Sí,Virtual,1,Aprobado
+989,EST-1989,Medicina,Semestre 6,22,Masculino,Lima,Colegio Nacional,2.5,0,12.0,81.8,0,No,No,Semipresencial,2,Aprobado
+990,EST-1990,Administración,Semestre 8,29,Femenino,Piura,Colegio Privado,5.5,4,8.8,77.3,1,No,Sí,Semipresencial,5,Desaprobado
+991,EST-1991,Derecho,Semestre 6,22,Masculino,Piura,Colegio Privado,2.2,8,12.8,92.9,0,No,Sí,Virtual,4,Aprobado
+992,EST-1992,Derecho,Semestre 6,18,Masculino,Trujillo,Colegio Privado,4.1,0,12.2,57.5,0,Sí,Sí,Virtual,3,Aprobado
+993,EST-1993,Contabilidad,Semestre 5,24,Masculino,Trujillo,CEBA,2.6,0,12.0,61.4,1,No,Sí,Virtual,4,Aprobado
+994,EST-1994,Psicología,Semestre 10,20,Masculino,Arequipa,Colegio Nacional,2.8,8,11.7,64.1,0,No,No,Presencial,5,Aprobado
+995,EST-1995,Administración,Semestre 9,23,Femenino,Piura,CEBA,1.6,0,12.8,84.0,2,No,No,Presencial,1,Aprobado
+996,EST-1996,Ingeniería Industrial,Semestre 9,22,Femenino,Arequipa,Colegio Privado,6.6,4,11.8,79.4,0,Sí,Sí,Semipresencial,5,Aprobado
+997,EST-1997,Contabilidad,Semestre 2,19,Masculino,Lima,CEBA,1.9,0,12.6,92.4,0,No,Sí,Semipresencial,4,Aprobado
+998,EST-1998,Contabilidad,Semestre 2,23,Femenino,Chiclayo,Colegio Privado,5.8,0,11.1,68.2,1,No,Sí,Presencial,4,Aprobado
+999,EST-1999,Sistemas,Semestre 10,23,Femenino,Trujillo,Colegio Nacional,5.1,0,15.3,91.6,0,No,No,Semipresencial,4,Aprobado
+1000,EST-2000,Derecho,Semestre 10,26,Masculino,Piura,Colegio Nacional,6.5,0,13.4,60.0,2,No,No,Semipresencial,2,Aprobado
